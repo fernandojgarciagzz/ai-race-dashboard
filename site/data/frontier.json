@@ -1,0 +1,1735 @@
+{
+ "headline": "Anthropic and Google are statistically tied at the top: Claude Fable 5.2 leads Gemini 4 Neon by 1.4 points, inside the margin of error.",
+ "kpis": {
+  "leader": "Claude Fable 5.2",
+  "leader_org": "Anthropic",
+  "leader_eci": 173.2,
+  "runner": "Gemini 4 Neon",
+  "runner_org": "Google",
+  "runner_eci": 171.8,
+  "gap": 1.4,
+  "tie": true,
+  "days_in_lead": 22,
+  "lead_since": "2026-11-09",
+  "labs_that_led": [
+   "OpenAI",
+   "Anthropic",
+   "Google"
+  ]
+ },
+ "records": [
+  {
+   "date": "2023-03-14",
+   "name": "GPT-4 (Mar 2023)",
+   "org": "OpenAI",
+   "eci": 121.6
+  },
+  {
+   "date": "2024-01-25",
+   "name": "GPT-4 Turbo (Nov 2023)",
+   "org": "OpenAI",
+   "eci": 124.7
+  },
+  {
+   "date": "2024-02-29",
+   "name": "Claude 3 Opus",
+   "org": "Anthropic",
+   "eci": 125.6
+  },
+  {
+   "date": "2024-04-09",
+   "name": "GPT-4 Turbo (Apr 2024)",
+   "org": "OpenAI",
+   "eci": 125.8
+  },
+  {
+   "date": "2024-05-13",
+   "name": "GPT-4o (May 2024)",
+   "org": "OpenAI",
+   "eci": 128.1
+  },
+  {
+   "date": "2024-06-20",
+   "name": "Claude 3.5 Sonnet",
+   "org": "Anthropic",
+   "eci": 130.0
+  },
+  {
+   "date": "2024-09-12",
+   "name": "o1-mini",
+   "org": "OpenAI",
+   "eci": 135.3
+  },
+  {
+   "date": "2024-12-17",
+   "name": "o1",
+   "org": "OpenAI",
+   "eci": 141.2
+  },
+  {
+   "date": "2025-03-31",
+   "name": "Gemini 2.5 Pro (Mar 2025)",
+   "org": "Google",
+   "eci": 144.0
+  },
+  {
+   "date": "2025-04-16",
+   "name": "o3",
+   "org": "OpenAI",
+   "eci": 147.1
+  },
+  {
+   "date": "2025-06-10",
+   "name": "o3-pro",
+   "org": "OpenAI",
+   "eci": 147.5
+  },
+  {
+   "date": "2025-08-07",
+   "name": "GPT-5",
+   "org": "OpenAI",
+   "eci": 150.0
+  },
+  {
+   "date": "2025-10-07",
+   "name": "GPT-5 Pro",
+   "org": "OpenAI",
+   "eci": 151.3
+  },
+  {
+   "date": "2025-11-18",
+   "name": "Gemini 3 Pro",
+   "org": "Google",
+   "eci": 153.0
+  },
+  {
+   "date": "2025-12-11",
+   "name": "GPT-5.2 Pro",
+   "org": "OpenAI",
+   "eci": 157.4
+  },
+  {
+   "date": "2026-03-05",
+   "name": "GPT-5.4 Pro",
+   "org": "OpenAI",
+   "eci": 160.3
+  },
+  {
+   "date": "2026-04-23",
+   "name": "GPT-5.5 Pro",
+   "org": "OpenAI",
+   "eci": 162.8
+  },
+  {
+   "date": "2026-06-09",
+   "name": "Claude Fable 5",
+   "org": "Anthropic",
+   "eci": 164.1
+  },
+  {
+   "date": "2026-07-24",
+   "name": "Claude Opus 5",
+   "org": "Anthropic",
+   "eci": 164.6
+  },
+  {
+   "date": "2026-09-01",
+   "name": "Claude Fable 5.1",
+   "org": "Anthropic",
+   "eci": 166.9
+  },
+  {
+   "date": "2026-09-03",
+   "name": "GPT-6 Astra",
+   "org": "OpenAI",
+   "eci": 169.1
+  },
+  {
+   "date": "2026-11-09",
+   "name": "Claude Fable 5.2",
+   "org": "Anthropic",
+   "eci": 173.2
+  }
+ ],
+ "all_models": [
+  {
+   "date": "2023-02-24",
+   "name": "LLaMA-65B",
+   "org": "Meta",
+   "eci": 101.7
+  },
+  {
+   "date": "2023-02-24",
+   "name": "LLaMA-33B",
+   "org": "Meta",
+   "eci": 96.9
+  },
+  {
+   "date": "2023-02-24",
+   "name": "LLaMA-13B",
+   "org": "Meta",
+   "eci": 85.8
+  },
+  {
+   "date": "2023-02-24",
+   "name": "LLaMA-7B",
+   "org": "Meta",
+   "eci": 77.9
+  },
+  {
+   "date": "2023-03-14",
+   "name": "GPT-4 (Mar 2023)",
+   "org": "OpenAI",
+   "eci": 121.6
+  },
+  {
+   "date": "2023-03-20",
+   "name": "Cerebras-GPT-13B",
+   "org": "Cerebras Systems",
+   "eci": 49.9
+  },
+  {
+   "date": "2023-04-11",
+   "name": "Dolly 2.0-12b",
+   "org": "Databricks",
+   "eci": 56.4
+  },
+  {
+   "date": "2023-04-12",
+   "name": "vicuna-13b-v1.1",
+   "org": "Unknown lab",
+   "eci": 76.6
+  },
+  {
+   "date": "2023-04-24",
+   "name": "Falcon-7B",
+   "org": "Technology Innovation Institute",
+   "eci": 73.8
+  },
+  {
+   "date": "2023-05-04",
+   "name": "RedPajama-INCITE-7B-Base",
+   "org": "Unknown lab",
+   "eci": 58.5
+  },
+  {
+   "date": "2023-05-05",
+   "name": "MPT-7B",
+   "org": "MosaicML",
+   "eci": 74.1
+  },
+  {
+   "date": "2023-05-17",
+   "name": "PaLM 2-L",
+   "org": "Unknown lab",
+   "eci": 114.0
+  },
+  {
+   "date": "2023-05-17",
+   "name": "PaLM 2-M",
+   "org": "Unknown lab",
+   "eci": 98.3
+  },
+  {
+   "date": "2023-05-17",
+   "name": "PaLM 2-S",
+   "org": "Unknown lab",
+   "eci": 94.2
+  },
+  {
+   "date": "2023-05-25",
+   "name": "Falcon-40B",
+   "org": "Technology Innovation Institute",
+   "eci": 91.1
+  },
+  {
+   "date": "2023-06-07",
+   "name": "open_llama_7b",
+   "org": "Unknown lab",
+   "eci": 65.0
+  },
+  {
+   "date": "2023-06-13",
+   "name": "GPT-4 (Jun 2023)",
+   "org": "OpenAI",
+   "eci": 119.9
+  },
+  {
+   "date": "2023-06-13",
+   "name": "GPT-3.5 Turbo (Jun 2023)",
+   "org": "OpenAI",
+   "eci": 106.1
+  },
+  {
+   "date": "2023-06-22",
+   "name": "MPT-30B",
+   "org": "MosaicML",
+   "eci": 85.7
+  },
+  {
+   "date": "2023-06-24",
+   "name": "chatglm2-6b",
+   "org": "Unknown lab",
+   "eci": 74.3
+  },
+  {
+   "date": "2023-06-27",
+   "name": "XGen-7B",
+   "org": "Salesforce",
+   "eci": 71.0
+  },
+  {
+   "date": "2023-07-05",
+   "name": "internlm-7b",
+   "org": "Unknown lab",
+   "eci": 85.0
+  },
+  {
+   "date": "2023-07-11",
+   "name": "Claude 2",
+   "org": "Anthropic",
+   "eci": 117.2
+  },
+  {
+   "date": "2023-07-18",
+   "name": "Llama 2-70B",
+   "org": "Meta",
+   "eci": 105.8
+  },
+  {
+   "date": "2023-07-18",
+   "name": "Llama 2-13B",
+   "org": "Meta",
+   "eci": 96.8
+  },
+  {
+   "date": "2023-07-18",
+   "name": "Llama 2-34B",
+   "org": "Meta",
+   "eci": 94.2
+  },
+  {
+   "date": "2023-07-18",
+   "name": "Llama 2-7B",
+   "org": "Meta",
+   "eci": 83.7
+  },
+  {
+   "date": "2023-07-20",
+   "name": "Stable Beluga 2",
+   "org": "Stability AI",
+   "eci": 109.6
+  },
+  {
+   "date": "2023-08-09",
+   "name": "Claude Instant",
+   "org": "Anthropic",
+   "eci": 114.1
+  },
+  {
+   "date": "2023-09-06",
+   "name": "Falcon-180B",
+   "org": "Technology Innovation Institute",
+   "eci": 107.2
+  },
+  {
+   "date": "2023-09-06",
+   "name": "Baichuan2-13B",
+   "org": "Baichuan",
+   "eci": 92.2
+  },
+  {
+   "date": "2023-09-11",
+   "name": "Phi-1.5",
+   "org": "Microsoft",
+   "eci": 69.0
+  },
+  {
+   "date": "2023-09-18",
+   "name": "internlm-20b",
+   "org": "Unknown lab",
+   "eci": 99.1
+  },
+  {
+   "date": "2023-09-20",
+   "name": "Baichuan 2-7B",
+   "org": "Baichuan",
+   "eci": 84.0
+  },
+  {
+   "date": "2023-09-24",
+   "name": "Qwen-14B",
+   "org": "Alibaba",
+   "eci": 101.9
+  },
+  {
+   "date": "2023-09-27",
+   "name": "Mistral 7B v0.1",
+   "org": "Mistral",
+   "eci": 103.0
+  },
+  {
+   "date": "2023-09-28",
+   "name": "Qwen-7B",
+   "org": "Alibaba",
+   "eci": 89.4
+  },
+  {
+   "date": "2023-11-02",
+   "name": "DeepSeek Coder 33B",
+   "org": "DeepSeek,Peking University",
+   "eci": 76.8
+  },
+  {
+   "date": "2023-11-02",
+   "name": "DeepSeek Coder 6.7B",
+   "org": "DeepSeek,Peking University",
+   "eci": 68.1
+  },
+  {
+   "date": "2023-11-06",
+   "name": "GPT-3.5 Turbo (Nov 2023)",
+   "org": "OpenAI",
+   "eci": 112.7
+  },
+  {
+   "date": "2023-11-22",
+   "name": "Yi 6B",
+   "org": "01.AI",
+   "eci": 94.7
+  },
+  {
+   "date": "2023-11-30",
+   "name": "Qwen-1_8B",
+   "org": "Unknown lab",
+   "eci": 60.5
+  },
+  {
+   "date": "2023-12-11",
+   "name": "Mixtral 8x7B",
+   "org": "Mistral",
+   "eci": 113.3
+  },
+  {
+   "date": "2023-12-12",
+   "name": "Phi-2",
+   "org": "Microsoft",
+   "eci": 96.6
+  },
+  {
+   "date": "2024-01-25",
+   "name": "GPT-4 Turbo (Nov 2023)",
+   "org": "OpenAI",
+   "eci": 124.7
+  },
+  {
+   "date": "2024-01-25",
+   "name": "GPT-3.5 Turbo (Jan 2024)",
+   "org": "OpenAI",
+   "eci": 112.9
+  },
+  {
+   "date": "2024-02-20",
+   "name": "StarCoder 2 15B",
+   "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
+   "eci": 96.5
+  },
+  {
+   "date": "2024-02-20",
+   "name": "StarCoder 2 7B",
+   "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
+   "eci": 73.1
+  },
+  {
+   "date": "2024-02-21",
+   "name": "Gemma 7B",
+   "org": "Google",
+   "eci": 103.3
+  },
+  {
+   "date": "2024-02-21",
+   "name": "Gemma 2B",
+   "org": "Google",
+   "eci": 76.4
+  },
+  {
+   "date": "2024-02-22",
+   "name": "StarCoder 2 3B",
+   "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
+   "eci": 67.2
+  },
+  {
+   "date": "2024-02-26",
+   "name": "Mistral Large",
+   "org": "Mistral",
+   "eci": 119.9
+  },
+  {
+   "date": "2024-02-26",
+   "name": "Nemotron-4 15B",
+   "org": "Nvidia",
+   "eci": 99.5
+  },
+  {
+   "date": "2024-02-29",
+   "name": "Claude 3 Opus",
+   "org": "Anthropic",
+   "eci": 125.6
+  },
+  {
+   "date": "2024-02-29",
+   "name": "Claude 3 Sonnet",
+   "org": "Anthropic",
+   "eci": 119.7
+  },
+  {
+   "date": "2024-03-01",
+   "name": "Yi-9B",
+   "org": "Unknown lab",
+   "eci": 102.4
+  },
+  {
+   "date": "2024-03-07",
+   "name": "Claude 3 Haiku",
+   "org": "Anthropic",
+   "eci": 117.8
+  },
+  {
+   "date": "2024-04-09",
+   "name": "GPT-4 Turbo (Apr 2024)",
+   "org": "OpenAI",
+   "eci": 125.8
+  },
+  {
+   "date": "2024-04-15",
+   "name": "CodeQwen1.5-7B",
+   "org": "Unknown lab",
+   "eci": 75.4
+  },
+  {
+   "date": "2024-04-17",
+   "name": "Mixtral 8x22B",
+   "org": "Mistral",
+   "eci": 118.7
+  },
+  {
+   "date": "2024-04-18",
+   "name": "Llama 3-70B",
+   "org": "Meta",
+   "eci": 121.3
+  },
+  {
+   "date": "2024-04-18",
+   "name": "Llama 3-8B",
+   "org": "Meta",
+   "eci": 109.2
+  },
+  {
+   "date": "2024-04-23",
+   "name": "phi-3-small 7.4B",
+   "org": "Microsoft",
+   "eci": 116.3
+  },
+  {
+   "date": "2024-04-23",
+   "name": "phi-3-medium 14B",
+   "org": "Microsoft",
+   "eci": 114.2
+  },
+  {
+   "date": "2024-04-23",
+   "name": "phi-3-mini 3.8B",
+   "org": "Microsoft",
+   "eci": 110.5
+  },
+  {
+   "date": "2024-05-07",
+   "name": "DeepSeek-V2 (MoE-236B, May 2024)",
+   "org": "DeepSeek",
+   "eci": 120.8
+  },
+  {
+   "date": "2024-05-09",
+   "name": "Falcon 2 11B",
+   "org": "Technology Innovation Institute",
+   "eci": 99.5
+  },
+  {
+   "date": "2024-05-13",
+   "name": "GPT-4o (May 2024)",
+   "org": "OpenAI",
+   "eci": 128.1
+  },
+  {
+   "date": "2024-05-14",
+   "name": "Gemini 1.5 Pro (May 2024)",
+   "org": "Google",
+   "eci": 125.4
+  },
+  {
+   "date": "2024-05-23",
+   "name": "Gemini 1.5 Flash (May 2024)",
+   "org": "Google",
+   "eci": 120.6
+  },
+  {
+   "date": "2024-06-07",
+   "name": "Qwen2-72B",
+   "org": "Alibaba",
+   "eci": 122.4
+  },
+  {
+   "date": "2024-06-13",
+   "name": "DeepSeek-Coder-V2-Lite-Base",
+   "org": "Unknown lab",
+   "eci": 99.6
+  },
+  {
+   "date": "2024-06-20",
+   "name": "Claude 3.5 Sonnet",
+   "org": "Anthropic",
+   "eci": 130.0
+  },
+  {
+   "date": "2024-06-24",
+   "name": "Gemma 2 27B",
+   "org": "Google",
+   "eci": 118.7
+  },
+  {
+   "date": "2024-06-24",
+   "name": "Gemma 2 9B",
+   "org": "Google",
+   "eci": 112.5
+  },
+  {
+   "date": "2024-07-18",
+   "name": "GPT-4o mini",
+   "org": "OpenAI",
+   "eci": 123.8
+  },
+  {
+   "date": "2024-07-18",
+   "name": "Mistral NeMo",
+   "org": "Mistral",
+   "eci": 113.8
+  },
+  {
+   "date": "2024-07-23",
+   "name": "Llama 3.1-405B",
+   "org": "Meta",
+   "eci": 127.9
+  },
+  {
+   "date": "2024-07-23",
+   "name": "Llama 3.1-70B",
+   "org": "Meta",
+   "eci": 124.7
+  },
+  {
+   "date": "2024-07-23",
+   "name": "Llama 3.1-8B",
+   "org": "Meta",
+   "eci": 111.0
+  },
+  {
+   "date": "2024-07-24",
+   "name": "Mistral Large 2 (Jul 2024)",
+   "org": "Mistral",
+   "eci": 126.4
+  },
+  {
+   "date": "2024-08-06",
+   "name": "GPT-4o (Aug 2024)",
+   "org": "OpenAI",
+   "eci": 127.1
+  },
+  {
+   "date": "2024-09-12",
+   "name": "o1-mini",
+   "org": "OpenAI",
+   "eci": 135.3
+  },
+  {
+   "date": "2024-09-12",
+   "name": "o1-preview",
+   "org": "OpenAI",
+   "eci": 133.6
+  },
+  {
+   "date": "2024-09-18",
+   "name": "Qwen2.5-Coder-32B",
+   "org": "Alibaba",
+   "eci": 118.6
+  },
+  {
+   "date": "2024-09-18",
+   "name": "Qwen2.5-Coder-14B",
+   "org": "Unknown lab",
+   "eci": 113.9
+  },
+  {
+   "date": "2024-09-18",
+   "name": "Qwen2.5-Coder (7B)",
+   "org": "Alibaba",
+   "eci": 107.8
+  },
+  {
+   "date": "2024-09-18",
+   "name": "Qwen2.5-Coder-3B",
+   "org": "Unknown lab",
+   "eci": 97.2
+  },
+  {
+   "date": "2024-09-18",
+   "name": "Qwen2.5-Coder (1.5B)",
+   "org": "Alibaba",
+   "eci": 89.6
+  },
+  {
+   "date": "2024-09-18",
+   "name": "Qwen2.5-Coder-0.5B",
+   "org": "Unknown lab",
+   "eci": 68.7
+  },
+  {
+   "date": "2024-09-19",
+   "name": "Qwen2.5-72B",
+   "org": "Alibaba",
+   "eci": 127.2
+  },
+  {
+   "date": "2024-09-24",
+   "name": "Gemini 1.5 Pro (Sept 2024)",
+   "org": "Google",
+   "eci": 130.5
+  },
+  {
+   "date": "2024-09-24",
+   "name": "Gemini 1.5 Flash (Sep 2024)",
+   "org": "Google",
+   "eci": 127.0
+  },
+  {
+   "date": "2024-09-24",
+   "name": "Llama 3.2 90B",
+   "org": "Meta",
+   "eci": 122.9
+  },
+  {
+   "date": "2024-10-22",
+   "name": "Claude 3.5 Sonnet (October 2024)",
+   "org": "Anthropic",
+   "eci": 133.3
+  },
+  {
+   "date": "2024-10-22",
+   "name": "Claude 3.5 Haiku",
+   "org": "Anthropic",
+   "eci": 124.8
+  },
+  {
+   "date": "2024-11-20",
+   "name": "GPT-4o (Nov 2024)",
+   "org": "OpenAI",
+   "eci": 128.8
+  },
+  {
+   "date": "2024-11-29",
+   "name": "INTELLECT-1",
+   "org": "Prime Intellect,Hugging Face,Arcee AI",
+   "eci": 83.8
+  },
+  {
+   "date": "2024-12-06",
+   "name": "Llama 3.3 70B",
+   "org": "Meta",
+   "eci": 126.2
+  },
+  {
+   "date": "2024-12-12",
+   "name": "Grok-2 (Dec 2024)",
+   "org": "xAI",
+   "eci": 129.8
+  },
+  {
+   "date": "2024-12-12",
+   "name": "Phi-4",
+   "org": "Microsoft Research",
+   "eci": 129.2
+  },
+  {
+   "date": "2024-12-17",
+   "name": "o1",
+   "org": "OpenAI",
+   "eci": 141.2
+  },
+  {
+   "date": "2024-12-26",
+   "name": "DeepSeek-V3",
+   "org": "DeepSeek",
+   "eci": 131.7
+  },
+  {
+   "date": "2025-01-20",
+   "name": "DeepSeek-R1",
+   "org": "DeepSeek",
+   "eci": 138.6
+  },
+  {
+   "date": "2025-01-21",
+   "name": "Gemini 2.0 Flash Thinking (Jan 2025)",
+   "org": "Google DeepMind,Google",
+   "eci": 133.7
+  },
+  {
+   "date": "2025-01-25",
+   "name": "Qwen2.5-Max",
+   "org": "Alibaba",
+   "eci": 131.2
+  },
+  {
+   "date": "2025-01-31",
+   "name": "o3-mini",
+   "org": "OpenAI",
+   "eci": 140.7
+  },
+  {
+   "date": "2025-02-05",
+   "name": "Gemini 2.0 Pro",
+   "org": "Google",
+   "eci": 135.4
+  },
+  {
+   "date": "2025-02-05",
+   "name": "Gemini 2.0 Flash (Feb 2025)",
+   "org": "Google DeepMind,Google",
+   "eci": 134.0
+  },
+  {
+   "date": "2025-02-24",
+   "name": "Claude 3.7 Sonnet",
+   "org": "Anthropic",
+   "eci": 141.0
+  },
+  {
+   "date": "2025-02-27",
+   "name": "GPT-4.5",
+   "org": "OpenAI",
+   "eci": 136.4
+  },
+  {
+   "date": "2025-03-05",
+   "name": "QwQ-32B",
+   "org": "Alibaba",
+   "eci": 136.5
+  },
+  {
+   "date": "2025-03-12",
+   "name": "Gemma 3 27B",
+   "org": "Google",
+   "eci": 127.6
+  },
+  {
+   "date": "2025-03-24",
+   "name": "DeepSeek-V3 (Mar 2025)",
+   "org": "DeepSeek",
+   "eci": 135.2
+  },
+  {
+   "date": "2025-03-31",
+   "name": "Gemini 2.5 Pro (Mar 2025)",
+   "org": "Google",
+   "eci": 144.0
+  },
+  {
+   "date": "2025-04-05",
+   "name": "Llama 4 Scout",
+   "org": "Meta",
+   "eci": 127.7
+  },
+  {
+   "date": "2025-04-06",
+   "name": "Llama 4 Maverick",
+   "org": "Meta",
+   "eci": 132.2
+  },
+  {
+   "date": "2025-04-09",
+   "name": "Grok 3",
+   "org": "xAI",
+   "eci": 137.5
+  },
+  {
+   "date": "2025-04-14",
+   "name": "GPT-4.1",
+   "org": "OpenAI",
+   "eci": 136.1
+  },
+  {
+   "date": "2025-04-14",
+   "name": "GPT-4.1 mini",
+   "org": "OpenAI",
+   "eci": 134.2
+  },
+  {
+   "date": "2025-04-14",
+   "name": "GPT-4.1 nano",
+   "org": "OpenAI",
+   "eci": 126.8
+  },
+  {
+   "date": "2025-04-16",
+   "name": "o3",
+   "org": "OpenAI",
+   "eci": 147.1
+  },
+  {
+   "date": "2025-04-16",
+   "name": "o4-mini",
+   "org": "OpenAI",
+   "eci": 145.3
+  },
+  {
+   "date": "2025-04-17",
+   "name": "Gemini 2.5 Flash (Apr 2025)",
+   "org": "Google",
+   "eci": 140.7
+  },
+  {
+   "date": "2025-04-28",
+   "name": "Qwen3-235B-A22B",
+   "org": "Alibaba",
+   "eci": 138.4
+  },
+  {
+   "date": "2025-04-28",
+   "name": "Qwen3-8B",
+   "org": "Alibaba",
+   "eci": 132.1
+  },
+  {
+   "date": "2025-04-29",
+   "name": "Qwen3-32B",
+   "org": "Alibaba",
+   "eci": 136.9
+  },
+  {
+   "date": "2025-04-29",
+   "name": "Qwen3-14B",
+   "org": "Alibaba",
+   "eci": 136.1
+  },
+  {
+   "date": "2025-04-29",
+   "name": "Qwen3-30B-A3B",
+   "org": "Alibaba",
+   "eci": 134.2
+  },
+  {
+   "date": "2025-05-06",
+   "name": "Gemini 2.5 Pro (May 2025)",
+   "org": "Google",
+   "eci": 140.6
+  },
+  {
+   "date": "2025-05-07",
+   "name": "Mistral Medium 3",
+   "org": "Mistral",
+   "eci": 132.8
+  },
+  {
+   "date": "2025-05-20",
+   "name": "Gemini 2.5 Flash (May 2025)",
+   "org": "Google",
+   "eci": 141.6
+  },
+  {
+   "date": "2025-05-22",
+   "name": "Claude Opus 4",
+   "org": "Anthropic",
+   "eci": 142.9
+  },
+  {
+   "date": "2025-05-22",
+   "name": "Claude Sonnet 4",
+   "org": "Anthropic",
+   "eci": 141.9
+  },
+  {
+   "date": "2025-05-28",
+   "name": "DeepSeek-R1 (May 2025)",
+   "org": "DeepSeek",
+   "eci": 140.7
+  },
+  {
+   "date": "2025-06-05",
+   "name": "Gemini 2.5 Pro (Jun 2025)",
+   "org": "Google",
+   "eci": 144.9
+  },
+  {
+   "date": "2025-06-10",
+   "name": "o3-pro",
+   "org": "OpenAI",
+   "eci": 147.5
+  },
+  {
+   "date": "2025-06-17",
+   "name": "Gemini 2.5 Flash (Jun 2025)",
+   "org": "Google",
+   "eci": 140.8
+  },
+  {
+   "date": "2025-06-17",
+   "name": "Gemini 2.5 Flash-Lite (Jun 2025)",
+   "org": "Google",
+   "eci": 133.0
+  },
+  {
+   "date": "2025-06-24",
+   "name": "Grok-3 mini",
+   "org": "xAI",
+   "eci": 139.9
+  },
+  {
+   "date": "2025-07-09",
+   "name": "Grok 4",
+   "org": "xAI",
+   "eci": 147.0
+  },
+  {
+   "date": "2025-07-12",
+   "name": "Kimi K2 (Jul 2025)",
+   "org": "Moonshot",
+   "eci": 141.2
+  },
+  {
+   "date": "2025-07-25",
+   "name": "Qwen3-235B-A22B-Thinking (Jul 2025)",
+   "org": "Alibaba",
+   "eci": 143.3
+  },
+  {
+   "date": "2025-07-25",
+   "name": "Qwen3-235B-A22B-Instruct (Jul 2025)",
+   "org": "Alibaba",
+   "eci": 137.9
+  },
+  {
+   "date": "2025-07-29",
+   "name": "Qwen3-30B-A3B-Instruct (Jul 2025)",
+   "org": "Alibaba",
+   "eci": 134.9
+  },
+  {
+   "date": "2025-07-30",
+   "name": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+   "org": "Alibaba",
+   "eci": 138.3
+  },
+  {
+   "date": "2025-08-05",
+   "name": "Claude Opus 4.1",
+   "org": "Anthropic",
+   "eci": 144.8
+  },
+  {
+   "date": "2025-08-05",
+   "name": "gpt-oss-120b",
+   "org": "OpenAI",
+   "eci": 140.2
+  },
+  {
+   "date": "2025-08-05",
+   "name": "gpt-oss-20b",
+   "org": "OpenAI",
+   "eci": 134.9
+  },
+  {
+   "date": "2025-08-07",
+   "name": "GPT-5",
+   "org": "OpenAI",
+   "eci": 150.0
+  },
+  {
+   "date": "2025-08-07",
+   "name": "GPT-5 mini",
+   "org": "OpenAI",
+   "eci": 146.1
+  },
+  {
+   "date": "2025-08-07",
+   "name": "GPT-5 nano",
+   "org": "OpenAI",
+   "eci": 139.1
+  },
+  {
+   "date": "2025-08-21",
+   "name": "DeepSeek-V3.1",
+   "org": "DeepSeek",
+   "eci": 140.9
+  },
+  {
+   "date": "2025-09-19",
+   "name": "Grok 4 Fast",
+   "org": "xAI",
+   "eci": 144.3
+  },
+  {
+   "date": "2025-09-24",
+   "name": "Qwen3-Max",
+   "org": "Alibaba",
+   "eci": 142.4
+  },
+  {
+   "date": "2025-09-25",
+   "name": "Gemini 2.5 Flash (Sep 2025)",
+   "org": "Google",
+   "eci": 141.9
+  },
+  {
+   "date": "2025-09-29",
+   "name": "Claude Sonnet 4.5",
+   "org": "Anthropic",
+   "eci": 147.6
+  },
+  {
+   "date": "2025-09-29",
+   "name": "DeepSeek-V3.2-Exp",
+   "org": "DeepSeek",
+   "eci": 144.4
+  },
+  {
+   "date": "2025-10-07",
+   "name": "GPT-5 Pro",
+   "org": "OpenAI",
+   "eci": 151.3
+  },
+  {
+   "date": "2025-10-15",
+   "name": "Claude Haiku 4.5",
+   "org": "Anthropic",
+   "eci": 142.8
+  },
+  {
+   "date": "2025-11-06",
+   "name": "Kimi K2 Thinking",
+   "org": "Moonshot",
+   "eci": 145.5
+  },
+  {
+   "date": "2025-11-13",
+   "name": "GPT-5.1",
+   "org": "OpenAI",
+   "eci": 151.0
+  },
+  {
+   "date": "2025-11-18",
+   "name": "Gemini 3 Pro",
+   "org": "Google",
+   "eci": 153.0
+  },
+  {
+   "date": "2025-11-24",
+   "name": "Claude Opus 4.5",
+   "org": "Anthropic",
+   "eci": 151.8
+  },
+  {
+   "date": "2025-12-01",
+   "name": "DeepSeek-V3.2",
+   "org": "DeepSeek",
+   "eci": 146.2
+  },
+  {
+   "date": "2025-12-11",
+   "name": "GPT-5.2 Pro",
+   "org": "OpenAI",
+   "eci": 157.4
+  },
+  {
+   "date": "2025-12-11",
+   "name": "GPT-5.2",
+   "org": "OpenAI",
+   "eci": 154.5
+  },
+  {
+   "date": "2025-12-17",
+   "name": "Gemini 3 Flash",
+   "org": "Google",
+   "eci": 152.4
+  },
+  {
+   "date": "2025-12-22",
+   "name": "GLM-4.7",
+   "org": "Z.ai",
+   "eci": 143.4
+  },
+  {
+   "date": "2026-01-27",
+   "name": "Kimi K2.5",
+   "org": "Moonshot",
+   "eci": 148.8
+  },
+  {
+   "date": "2026-02-05",
+   "name": "Claude Opus 4.6",
+   "org": "Anthropic",
+   "eci": 156.3
+  },
+  {
+   "date": "2026-02-11",
+   "name": "GLM-5",
+   "org": "Z.ai",
+   "eci": 146.5
+  },
+  {
+   "date": "2026-02-13",
+   "name": "Qwen3.5 397B-A17B",
+   "org": "Alibaba",
+   "eci": 147.9
+  },
+  {
+   "date": "2026-02-16",
+   "name": "Qwen 3.5 Plus (hosted 397B-A17B)",
+   "org": "Alibaba",
+   "eci": 147.3
+  },
+  {
+   "date": "2026-02-17",
+   "name": "Claude Sonnet 4.6",
+   "org": "Anthropic",
+   "eci": 152.9
+  },
+  {
+   "date": "2026-02-17",
+   "name": "Grok 4.20",
+   "org": "xAI",
+   "eci": 152.3
+  },
+  {
+   "date": "2026-02-19",
+   "name": "Gemini 3.1 Pro",
+   "org": "Google",
+   "eci": 156.3
+  },
+  {
+   "date": "2026-02-24",
+   "name": "Qwen3.5-35B-A3B",
+   "org": "Alibaba",
+   "eci": 144.1
+  },
+  {
+   "date": "2026-02-24",
+   "name": "Qwen3.5-9B",
+   "org": "Alibaba",
+   "eci": 139.5
+  },
+  {
+   "date": "2026-02-25",
+   "name": "Qwen 3.5 Flash (hosted 35B-A3B)",
+   "org": "Alibaba",
+   "eci": 143.9
+  },
+  {
+   "date": "2026-03-03",
+   "name": "Gemini 3.1 Flash-Lite",
+   "org": "Google",
+   "eci": 145.1
+  },
+  {
+   "date": "2026-03-05",
+   "name": "GPT-5.4 Pro",
+   "org": "OpenAI",
+   "eci": 160.3
+  },
+  {
+   "date": "2026-03-05",
+   "name": "GPT-5.4",
+   "org": "OpenAI",
+   "eci": 157.9
+  },
+  {
+   "date": "2026-03-17",
+   "name": "GPT-5.4 Mini",
+   "org": "OpenAI",
+   "eci": 149.4
+  },
+  {
+   "date": "2026-03-17",
+   "name": "GPT-5.4 Nano",
+   "org": "OpenAI",
+   "eci": 146.4
+  },
+  {
+   "date": "2026-03-31",
+   "name": "Qwen 3.6 Plus",
+   "org": "Alibaba",
+   "eci": 148.9
+  },
+  {
+   "date": "2026-04-02",
+   "name": "Gemma 4 31B IT",
+   "org": "Google",
+   "eci": 144.2
+  },
+  {
+   "date": "2026-04-02",
+   "name": "Gemma 4 26B A4B",
+   "org": "Google",
+   "eci": 141.6
+  },
+  {
+   "date": "2026-04-07",
+   "name": "GLM-5.1",
+   "org": "Z.ai",
+   "eci": 150.7
+  },
+  {
+   "date": "2026-04-08",
+   "name": "Muse Spark",
+   "org": "Meta",
+   "eci": 153.2
+  },
+  {
+   "date": "2026-04-14",
+   "name": "Qwen 3.6 35B-A3B",
+   "org": "Alibaba",
+   "eci": 144.1
+  },
+  {
+   "date": "2026-04-16",
+   "name": "Claude Opus 4.7",
+   "org": "Anthropic",
+   "eci": 157.5
+  },
+  {
+   "date": "2026-04-17",
+   "name": "Grok 4.3 Beta",
+   "org": "xAI",
+   "eci": 149.9
+  },
+  {
+   "date": "2026-04-20",
+   "name": "Kimi K2.6",
+   "org": "Moonshot",
+   "eci": 151.7
+  },
+  {
+   "date": "2026-04-20",
+   "name": "Qwen 3.6 Max (Preview)",
+   "org": "Alibaba",
+   "eci": 149.9
+  },
+  {
+   "date": "2026-04-22",
+   "name": "Qwen3.6 27B",
+   "org": "Alibaba",
+   "eci": 146.8
+  },
+  {
+   "date": "2026-04-23",
+   "name": "GPT-5.5 Pro",
+   "org": "OpenAI",
+   "eci": 162.8
+  },
+  {
+   "date": "2026-04-23",
+   "name": "GPT-5.5",
+   "org": "OpenAI",
+   "eci": 160.2
+  },
+  {
+   "date": "2026-04-24",
+   "name": "DeepSeek-V4-Pro",
+   "org": "DeepSeek",
+   "eci": 150.2
+  },
+  {
+   "date": "2026-04-24",
+   "name": "DeepSeek-V4-Flash",
+   "org": "DeepSeek",
+   "eci": 146.8
+  },
+  {
+   "date": "2026-04-27",
+   "name": "Qwen 3.6 Flash",
+   "org": "Alibaba",
+   "eci": 143.8
+  },
+  {
+   "date": "2026-04-28",
+   "name": "Mistral Medium 3.5",
+   "org": "Mistral",
+   "eci": 141.7
+  },
+  {
+   "date": "2026-05-19",
+   "name": "Gemini 3.5 Flash",
+   "org": "Google",
+   "eci": 155.4
+  },
+  {
+   "date": "2026-05-19",
+   "name": "Qwen3.7-Max",
+   "org": "Alibaba",
+   "eci": 154.6
+  },
+  {
+   "date": "2026-05-28",
+   "name": "Claude Opus 4.8",
+   "org": "Anthropic",
+   "eci": 159.9
+  },
+  {
+   "date": "2026-06-01",
+   "name": "MiniMax-M3",
+   "org": "MiniMax",
+   "eci": 147.8
+  },
+  {
+   "date": "2026-06-02",
+   "name": "Qwen3.7-Plus",
+   "org": "Alibaba",
+   "eci": 148.0
+  },
+  {
+   "date": "2026-06-04",
+   "name": "Nemotron 3 Ultra",
+   "org": "Nvidia",
+   "eci": 147.0
+  },
+  {
+   "date": "2026-06-09",
+   "name": "Claude Fable 5",
+   "org": "Anthropic",
+   "eci": 164.1
+  },
+  {
+   "date": "2026-06-12",
+   "name": "Kimi K2.7 Code",
+   "org": "Moonshot",
+   "eci": 151.1
+  },
+  {
+   "date": "2026-06-16",
+   "name": "GLM-5.2",
+   "org": "Z.ai",
+   "eci": 153.1
+  },
+  {
+   "date": "2026-06-30",
+   "name": "Claude Sonnet 5",
+   "org": "Anthropic",
+   "eci": 156.9
+  },
+  {
+   "date": "2026-07-08",
+   "name": "Grok 4.5",
+   "org": "xAI",
+   "eci": 155.0
+  },
+  {
+   "date": "2026-07-09",
+   "name": "GPT-5.6 Sol",
+   "org": "OpenAI",
+   "eci": 163.0
+  },
+  {
+   "date": "2026-07-09",
+   "name": "GPT-5.6 Terra",
+   "org": "OpenAI",
+   "eci": 160.7
+  },
+  {
+   "date": "2026-07-09",
+   "name": "GPT-5.6 Luna",
+   "org": "OpenAI",
+   "eci": 156.7
+  },
+  {
+   "date": "2026-07-09",
+   "name": "Muse Spark 1.1",
+   "org": "Meta",
+   "eci": 154.9
+  },
+  {
+   "date": "2026-07-15",
+   "name": "Inkling-Small",
+   "org": "Thinking Machines",
+   "eci": 150.8
+  },
+  {
+   "date": "2026-07-15",
+   "name": "Inkling",
+   "org": "Thinking Machines",
+   "eci": 148.4
+  },
+  {
+   "date": "2026-07-16",
+   "name": "Kimi K3",
+   "org": "Moonshot",
+   "eci": 158.6
+  },
+  {
+   "date": "2026-07-21",
+   "name": "Gemini 3.6 Flash",
+   "org": "Google",
+   "eci": 155.2
+  },
+  {
+   "date": "2026-07-21",
+   "name": "Gemini 3.5 Flash-Lite",
+   "org": "Google",
+   "eci": 145.6
+  },
+  {
+   "date": "2026-07-24",
+   "name": "Claude Opus 5",
+   "org": "Anthropic",
+   "eci": 164.6
+  },
+  {
+   "date": "2026-07-31",
+   "name": "DeepSeek V4 Flash 0731",
+   "org": "DeepSeek",
+   "eci": 154.4
+  },
+  {
+   "date": "2026-08-02",
+   "name": "Qwen 3.8 Max",
+   "org": "Alibaba",
+   "eci": 157.6
+  },
+  {
+   "date": "2026-08-05",
+   "name": "Muse Spark 1.2",
+   "org": "Meta",
+   "eci": 155.0
+  },
+  {
+   "date": "2026-08-12",
+   "name": "Grok 4.6",
+   "org": "xAI",
+   "eci": 157.8
+  },
+  {
+   "date": "2026-08-13",
+   "name": "Gemini 3.7 Flash",
+   "org": "Google",
+   "eci": 158.4
+  },
+  {
+   "date": "2026-08-13",
+   "name": "DeepSeek V4 Pro 0813",
+   "org": "DeepSeek",
+   "eci": 156.0
+  },
+  {
+   "date": "2026-08-14",
+   "name": "GLM-5.3",
+   "org": "Z.ai",
+   "eci": 157.0
+  },
+  {
+   "date": "2026-08-14",
+   "name": "Qwen 3.8 27B",
+   "org": "Alibaba",
+   "eci": 152.7
+  },
+  {
+   "date": "2026-08-20",
+   "name": "GLM-5.3-Flash",
+   "org": "Z.ai",
+   "eci": 153.8
+  },
+  {
+   "date": "2026-09-01",
+   "name": "Claude Fable 5.1",
+   "org": "Anthropic",
+   "eci": 166.9
+  },
+  {
+   "date": "2026-09-01",
+   "name": "Qwen3.8 Max (0902)",
+   "org": "Alibaba",
+   "eci": 155.9
+  },
+  {
+   "date": "2026-09-02",
+   "name": "Gemini 3.8 Flash",
+   "org": "Google",
+   "eci": 158.8
+  },
+  {
+   "date": "2026-09-02",
+   "name": "Muse Spark 1.3",
+   "org": "Meta",
+   "eci": 158.2
+  },
+  {
+   "date": "2026-09-03",
+   "name": "GPT-6 Astra",
+   "org": "OpenAI",
+   "eci": 169.1
+  },
+  {
+   "date": "2026-09-09",
+   "name": "DeepSeek V4.1 Flash",
+   "org": "DeepSeek",
+   "eci": 157.0
+  },
+  {
+   "date": "2026-09-21",
+   "name": "Grok 4.7",
+   "org": "xAI",
+   "eci": 156.4
+  },
+  {
+   "date": "2026-09-22",
+   "name": "Claude Opus 5.5",
+   "org": "Anthropic",
+   "eci": 168.5
+  },
+  {
+   "date": "2026-09-22",
+   "name": "GPT-6 Sol",
+   "org": "OpenAI",
+   "eci": 163.7
+  },
+  {
+   "date": "2026-09-22",
+   "name": "GPT-6 Luna",
+   "org": "OpenAI",
+   "eci": 156.4
+  },
+  {
+   "date": "2026-09-28",
+   "name": "Claude Sonnet 5.5",
+   "org": "Anthropic",
+   "eci": 166.4
+  },
+  {
+   "date": "2026-09-29",
+   "name": "GPT-6.1 Sol",
+   "org": "OpenAI",
+   "eci": 168.5
+  },
+  {
+   "date": "2026-10-05",
+   "name": "Beam 1.0",
+   "org": "Reflection",
+   "eci": 150.8
+  },
+  {
+   "date": "2026-10-06",
+   "name": "Mistral Large 4 Preview",
+   "org": "Mistral",
+   "eci": 152.8
+  },
+  {
+   "date": "2026-10-07",
+   "name": "Claude Haiku 5.5",
+   "org": "Anthropic",
+   "eci": 160.2
+  },
+  {
+   "date": "2026-10-12",
+   "name": "Muse Wonder",
+   "org": "Meta",
+   "eci": 161.8
+  },
+  {
+   "date": "2026-10-13",
+   "name": "Gemini 4 Argon",
+   "org": "Google",
+   "eci": 166.5
+  },
+  {
+   "date": "2026-10-15",
+   "name": "Muse Spark Open",
+   "org": "Meta",
+   "eci": 155.5
+  },
+  {
+   "date": "2026-10-17",
+   "name": "DeepSeek V4.1 Flash 1017",
+   "org": "DeepSeek",
+   "eci": 159.4
+  },
+  {
+   "date": "2026-10-23",
+   "name": "Kimi K3.1 Pro",
+   "org": "Moonshot",
+   "eci": 161.1
+  },
+  {
+   "date": "2026-10-26",
+   "name": "GPT-6.1 Terra",
+   "org": "OpenAI",
+   "eci": 167.3
+  },
+  {
+   "date": "2026-10-29",
+   "name": "Mistral Large 4",
+   "org": "Mistral",
+   "eci": 154.6
+  },
+  {
+   "date": "2026-11-09",
+   "name": "Claude Fable 5.2",
+   "org": "Anthropic",
+   "eci": 173.2
+  },
+  {
+   "date": "2026-11-09",
+   "name": "Muse Ember",
+   "org": "Meta",
+   "eci": 158.7
+  },
+  {
+   "date": "2026-11-10",
+   "name": "Gemini 4 Carbon",
+   "org": "Google",
+   "eci": 169.1
+  },
+  {
+   "date": "2026-11-12",
+   "name": "Gemini 4 Hydrogen",
+   "org": "Google",
+   "eci": 166.5
+  },
+  {
+   "date": "2026-11-16",
+   "name": "Qwen4-Max",
+   "org": "Alibaba",
+   "eci": 160.0
+  },
+  {
+   "date": "2026-11-17",
+   "name": "GPT-6.2 Astra",
+   "org": "OpenAI",
+   "eci": 171.6
+  },
+  {
+   "date": "2026-11-17",
+   "name": "GPT-6.2 Sol",
+   "org": "OpenAI",
+   "eci": 162.6
+  },
+  {
+   "date": "2026-11-18",
+   "name": "Gemini 4 Neon",
+   "org": "Google",
+   "eci": 171.8
+  },
+  {
+   "date": "2026-11-20",
+   "name": "Inkling 2 Mini",
+   "org": "Thinking Machines",
+   "eci": 153.0
+  }
+ ],
+ "today": "2026-12-01"
+}

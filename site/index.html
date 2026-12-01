@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The AI Race, honestly measured</title>
+  <meta name="description" content="Who is actually winning the AI race? Capability, price, usage and compute tell four different stories. Updated daily from Epoch AI and OpenRouter.">
+  <meta property="og:title" content="The AI Race, honestly measured">
+  <meta property="og:description" content="Capability, price, usage and compute tell four different stories. Updated daily.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23191919'/><path d='M7 23 L13 16 L18 19 L25 9' stroke='%23f47230' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.plot.ly/plotly-basic-2.35.2.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="back" href="https://fernandogarciag.com">← fernandogarciag.com</a>
+
+  <header class="masthead">
+    <p class="kicker">The AI Race · <span id="updated">updated daily</span></p>
+    <h1>Who's actually winning the AI race?</h1>
+    <p class="deck">It depends on what you measure. Capability, price, usage and compute tell four different stories, and they don't agree.</p>
+    <div class="kpis" id="kpis" aria-live="polite"></div>
+  </header>
+
+  <main>
+    <section class="story" id="frontier">
+      <p class="kicker"><span class="num">01</span> Capability</p>
+      <h2 data-headline="frontier">&nbsp;</h2>
+      <p class="how">Every dot is a model, scored on the <a href="https://epoch.ai/eci">Epoch Capabilities Index</a>, which combines dozens of benchmarks into one scale. The line follows the state of the art: each step up is a model that beat everything before it.</p>
+      <div class="chart chart-tall" id="chart-frontier" role="img" aria-label="State-of-the-art AI capability over time"></div>
+      <p class="source">Source: Epoch AI, Epoch Capabilities Index (CC BY 4.0) · <span data-asof="eci"></span></p>
+      <details class="data"><summary>Show the data</summary><div data-table="frontier"></div></details>
+    </section>
+
+    <section class="story" id="leaderboard">
+      <p class="kicker"><span class="num">02</span> Capability, today</p>
+      <h2 data-headline="leaderboard">&nbsp;</h2>
+      <p class="how">The top 12 models. The bar around each score is its 90% confidence range. Bars that reach the shaded zone overlap with the leader, so the data can't really separate them.</p>
+      <div class="chart" id="chart-leaderboard" role="img" aria-label="Top 12 models with confidence intervals"></div>
+      <p class="source">Source: Epoch AI, Epoch Capabilities Index (CC BY 4.0)</p>
+      <details class="data"><summary>Show the data</summary><div data-table="leaderboard"></div></details>
+    </section>
+
+    <section class="story" id="gap">
+      <p class="kicker"><span class="num">03</span> The chasers</p>
+      <h2 data-headline="gap">&nbsp;</h2>
+      <p class="how">How many months behind closed models the best open-weight model is (open weights means anyone can download and run it). At every month we take the best open model so far and ask: when did a closed model first reach that score?</p>
+      <div class="chart" id="chart-gap" role="img" aria-label="Months open-weight models trail closed models"></div>
+      <p class="source">Source: Epoch AI, Epoch Capabilities Index (CC BY 4.0) · Calculation: this site</p>
+      <details class="data"><summary>Show the data</summary><div data-table="gap"></div></details>
+    </section>
+
+    <section class="story" id="price">
+      <p class="kicker"><span class="num">04</span> Price</p>
+      <h2 data-headline="price">&nbsp;</h2>
+      <p class="how">Capability against list price for models released in the last 18 months. The price axis is logarithmic: each gridline is 10x. The line connects the best-value models; nothing cheaper beats them.</p>
+      <div class="chart chart-tall" id="chart-price" role="img" aria-label="Capability versus price per million tokens"></div>
+      <p class="source">Sources: Epoch AI (CC BY 4.0), OpenRouter list prices · Blended price assumes 3 input tokens per output token</p>
+      <details class="data"><summary>Show the data</summary><div data-table="price"></div></details>
+    </section>
+
+    <section class="story" id="usage">
+      <p class="kicker"><span class="num">05</span> Usage</p>
+      <h2 data-headline="usage">&nbsp;</h2>
+      <p class="how">Share of all tokens processed through OpenRouter over the last 30 days, by lab. OpenRouter is used mostly by developers building apps, so this shows what builders choose, not what ChatGPT or Claude app users use.</p>
+      <div class="chart" id="chart-usage" role="img" aria-label="Share of tokens by lab on OpenRouter"></div>
+      <p class="source" data-usage-source>Source: OpenRouter (openrouter.ai/rankings), CC BY 4.0</p>
+      <details class="data"><summary>Show the data</summary><div data-table="usage"></div></details>
+    </section>
+
+    <section class="story" id="chips">
+      <p class="kicker"><span class="num">06</span> Compute</p>
+      <h2 data-headline="chips">&nbsp;</h2>
+      <p class="how">New AI computing power shipped each quarter, by chip designer, in H100-equivalents (how many NVIDIA H100s it would take to match it). Estimates, not reported sales.</p>
+      <div class="chart" id="chart-chips" role="img" aria-label="AI compute shipped per quarter by chip designer"></div>
+      <p class="source">Source: Epoch AI, Data on AI chip sales (CC BY 4.0)</p>
+      <details class="data"><summary>Show the data</summary><div data-table="chips"></div></details>
+    </section>
+  </main>
+
+  <footer class="method">
+    <h2>How this works</h2>
+    <p>A Python pipeline runs once a day on GitHub Actions. It downloads each source, checks that it still has the format it should, computes every chart and its headline, and saves small JSON files. This page only draws them. If a source changes or goes down, the run fails and this page keeps showing the last good data instead of breaking.</p>
+    <p>Every headline on this page is written by the data, not by hand. When the numbers change, the sentences change.</p>
+    <p class="fine" id="meta-line"></p>
+    <p class="fine">Built by <a href="https://fernandogarciag.com">Fernando García</a> · <a href="https://github.com/fernandojgarciagzz/ai-race-dashboard">Code on GitHub</a></p>
+  </footer>
+</body>
+</html>

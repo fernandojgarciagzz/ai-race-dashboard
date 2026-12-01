@@ -1,0 +1,68 @@
+# Daily refresh: fetch data -> validate -> rebuild JSON -> commit -> deploy to GitHub Pages.
+#
+# If a source breaks its contract, build.py keeps that chart's last good JSON,
+# updates everything else, and exits with an error. We still commit and deploy
+# what succeeded, then fail the run at the end, so GitHub emails you while the
+# site keeps working.
+
+name: Refresh data and deploy
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # every day at 09:17 UTC (03:17 Monterrey)
+  workflow_dispatch:        # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths: ["site/**", "pipeline/**", ".github/workflows/**"]
+
+permissions:
+  contents: write   # commit the refreshed data back to the repo
+  pages: write      # deploy to GitHub Pages
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - run: pip install -r pipeline/requirements.txt
+
+      - name: Build data
+        id: build
+        continue-on-error: true
+        run: python pipeline/build.py
+
+      - name: Commit refreshed data
+        run: |
+          git config user.name "data-bot"
+          git config user.email "data-bot@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || git commit -m "Refresh data $(date -u +%Y-%m-%d)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Fail loudly if any source broke
+        if: steps.build.outcome == 'failure'
+        run: |
+          echo "::error::One or more data sources failed. See the 'Build data' step. The site is still serving the last good data for those charts."
+          exit 1

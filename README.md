@@ -1,73 +1,58 @@
-# The AI Race Dashboard
+# The AI Race, honestly measured
 
-A live, data-driven dashboard tracking the global AI competition across benchmarks, pricing, compute, and more. Built with Plotly Dash.
+**Who's actually winning the AI race? It depends on what you measure.** Capability, price, usage and compute tell four different stories, and they don't agree.
 
-**Live at**: [ai-race-dashboard.onrender.com](https://ai-race-dashboard.onrender.com)
+A static data story with six charts, refreshed every day from public data. Every headline on the page is computed from the data, so the sentences change when the numbers do.
 
-## Charts
+## The six charts
 
-| # | Title | Source | Refresh |
-|---|-------|--------|---------|
-| 1 | **Which AI model is the best right now?** — Benchmark heatmap across Math, Code, Reasoning, Science, Common Sense (z-score normalized) | Epoch AI `eci_benchmarks.csv` | 24h |
-| 2 | **How much memory can AI hold?** — Context window distribution (≤8K to >1M tokens) | OpenRouter API | 5min |
-| 3 | **How much does AI cost and who's cheapest?** — Pricing scatter (prompt vs completion per 1M tokens) | OpenRouter API | 5min |
-| 4 | **Who's investing most in winning this race?** — Model release timeline with training compute | Epoch AI `notable_ai_models.csv` + `eci_benchmarks.csv` | 24h |
-| 5 | **What can each company's AI actually do?** — Multimodal capabilities heatmap (deduplicated by family) | OpenRouter API | 5min |
-| 6 | **Who makes the chips powering AI?** — Chip manufacturer dominance (US vs China) | Epoch AI `ml_hardware.csv` | 24h |
-| 7 | **Where is AI compute? A global map** — GPU clusters plotted on a world map (anonymized clusters shown as hollow diamonds) | Epoch AI `gpu_clusters.csv` | 24h |
-| 8 | **Who's winning the open-source AI race?** — Downloads by org, recency-weighted (60-day half-life) | HuggingFace API | 5min |
-| 9 | **What's trending in AI right now?** — Top 15 trending text-generation models | HuggingFace API | 5min |
-| 10 | **Who leads each AI modality?** — #1 model per capability (images, voice, video, etc.) | HuggingFace API | 5min |
-| 11 | **Which AI can actually code?** — SWE-bench real-world coding leaderboard | SWE-bench | 6h |
-| 12 | **Which AI SDK are developers choosing?** — Weekly PyPI installs for major AI packages | PyPI Stats | 24h |
+| # | Question | Source |
+|---|----------|--------|
+| 1 | Who holds the state of the art, and since when? | Epoch AI, Epoch Capabilities Index |
+| 2 | Is the leader actually ahead, or is it a tie? (confidence intervals) | Epoch AI, ECI |
+| 3 | How far behind are open-weight models? | Epoch AI, ECI (lag calculated here) |
+| 4 | How much capability do you get per dollar? | Epoch AI ECI × OpenRouter list prices |
+| 5 | What do developers actually use? | OpenRouter rankings (token share) |
+| 6 | Who builds the chips? | Epoch AI, Data on AI chip sales |
 
-## Data Sources
+## Why these sources (and not others)
 
-- **[Epoch AI](https://epoch.ai)** (CC BY 4.0) — Benchmarks, notable models, GPU clusters, ML hardware
-- **[OpenRouter](https://openrouter.ai)** — Model pricing, context lengths, capabilities
-- **[HuggingFace](https://huggingface.co)** — Download counts, trending, modality leaders
-- **[SWE-bench](https://www.swebench.com)** — Real-world software engineering benchmark
-- **[PyPI Stats](https://pypistats.org)** — Python package download statistics
+The v1 dashboard used HuggingFace downloads, a scraped SWE-bench page, and hand-picked benchmarks. v2 keeps only sources where **the metric matches the claim**:
 
-All data is fetched live at runtime. No static datasets are stored in the repo.
+- **Epoch Capabilities Index**: one capability score per model, combining many benchmarks, with confidence intervals. Better than picking 5 benchmarks, which saturate and can be cherry-picked.
+- **OpenRouter rankings**: real token usage, CC BY 4.0. Caveat shown on the page: it covers OpenRouter traffic (mostly developers), not the whole market.
+- **Epoch chip sales**: compute shipped in H100-equivalents, i.e. actual market share, instead of counting chip models.
+- **Dropped**: HuggingFace downloads (inflated by re-uploads), SWE-bench scraping (fragile, stale), PyPI and context windows (no story).
 
 ## Architecture
 
 ```
-app.py              Dash layout + callbacks (one per chart)
-data/
-  fetch.py          Downloads & caches data from external APIs
-  process.py        Transforms raw data into chart-ready DataFrames
-assets/
-  style.css         Dark theme styling
+pipeline/
+  sources.py   download each source + check its "contract" (columns, row count, freshness)
+  build.py     turn raw data into one small JSON per chart, including its headline
+site/
+  index.html   the page
+  styles.css   design tokens (light + dark, colorblind-checked palette)
+  app.js       draws charts with Plotly from site/data/*.json, no calculations
+  data/        JSON snapshots, committed daily by the GitHub Action
+.github/workflows/refresh.yml   daily: build → commit data → deploy to GitHub Pages
 ```
 
-**Caching strategy**:
-- Epoch CSVs: cached 24 hours in memory, stale fallback on failure
-- OpenRouter / HuggingFace: cached 5 minutes
+**Why static + daily snapshots instead of a live Dash server?**
+- No server: no cold starts, nothing to keep awake, free hosting.
+- **Fail loudly in the pipeline, never in front of a visitor.** v1 broke for weeks because Epoch renamed one column and the error showed on the live page. Now a broken source fails the GitHub Action (you get an email), its chart keeps yesterday's data, and every other chart still updates.
+- The git history of `site/data/` becomes a free daily archive.
 
 ## Run locally
 
 ```bash
-pip install -r requirements.txt
-python app.py
-# Open http://localhost:8050
+pip install -r pipeline/requirements.txt
+python pipeline/build.py          # writes site/data/*.json
+cd site && python -m http.server  # open http://localhost:8000
 ```
 
-## Deploy
+## Licenses and attribution
 
-Configured for [Render](https://render.com) via `render.yaml`. Pushes to `main` trigger automatic deploys.
-
-```yaml
-startCommand: gunicorn app:server --bind 0.0.0.0:$PORT
-```
-
-## Notable design decisions
-
-- **Zero maintenance** — All data is fetched live from public APIs. No static datasets, no API keys, no manual updates.
-- **Two-layer explanations** — Each chart has a static description (how to read it) and a dynamic insight (what the data says), both generated from live data.
-- **Mobile-friendly** — All charts have zoom/drag/pinch disabled (`fixedrange`, `dragmode=False`, `scrollZoom=False`) to prevent accidental zoom on touch devices.
-- **Timeline 2026 gap** — `notable_ai_models.csv` ends in Dec 2025. Recent models (GPT-5.4 Pro, Claude Opus 4.6, Gemini 3.1 Pro, etc.) are supplemented from `eci_benchmarks.csv` and displayed as diamond markers. A flagship filter deduplicates model families and keeps only the last 6 months.
-- **China GPU clusters** — Epoch AI anonymizes Chinese cluster locations to a single centroid. The map applies jitter to visualize all 253 clusters with an annotation noting the anonymization.
-- **Context window dedup** — OpenRouter lists multiple variants of the same model. The context chart deduplicates by family and keeps the variant with the largest context window.
-- **Chip geopolitics** — Manufacturer country of origin is mapped manually (`CHIP_MANUFACTURER_COUNTRY` in process.py) to color bars by US/China/Other.
+- Epoch AI data: CC BY 4.0. Credit: Epoch AI, epoch.ai.
+- OpenRouter rankings data: CC BY 4.0. Source: OpenRouter (openrouter.ai/rankings).
+- OpenRouter list prices from the public models API.

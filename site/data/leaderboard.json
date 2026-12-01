@@ -1,0 +1,125 @@
+{
+ "headline": "9 models from 3 labs (Anthropic, Google, OpenAI) are within the leader's margin of error. At the top, the ranking is closer than it looks.",
+ "rows": [
+  {
+   "name": "Claude Fable 5.2",
+   "org": "Anthropic",
+   "eci": 173.2,
+   "low": 169.7,
+   "high": 176.9,
+   "open": false,
+   "date": "2026-11-09",
+   "tied_with_leader": true
+  },
+  {
+   "name": "Gemini 4 Neon",
+   "org": "Google",
+   "eci": 171.8,
+   "low": 168.4,
+   "high": 175.7,
+   "open": false,
+   "date": "2026-11-18",
+   "tied_with_leader": true
+  },
+  {
+   "name": "GPT-6.2 Astra",
+   "org": "OpenAI",
+   "eci": 171.6,
+   "low": 168.3,
+   "high": 175.4,
+   "open": false,
+   "date": "2026-11-17",
+   "tied_with_leader": true
+  },
+  {
+   "name": "Gemini 4 Carbon",
+   "org": "Google",
+   "eci": 169.1,
+   "low": 166.1,
+   "high": 172.5,
+   "open": false,
+   "date": "2026-11-10",
+   "tied_with_leader": true
+  },
+  {
+   "name": "GPT-6 Astra",
+   "org": "OpenAI",
+   "eci": 169.1,
+   "low": 166.2,
+   "high": 172.4,
+   "open": false,
+   "date": "2026-09-03",
+   "tied_with_leader": true
+  },
+  {
+   "name": "Claude Opus 5.5",
+   "org": "Anthropic",
+   "eci": 168.5,
+   "low": 165.7,
+   "high": 171.6,
+   "open": false,
+   "date": "2026-09-22",
+   "tied_with_leader": true
+  },
+  {
+   "name": "GPT-6.1 Sol",
+   "org": "OpenAI",
+   "eci": 168.5,
+   "low": 165.6,
+   "high": 171.7,
+   "open": false,
+   "date": "2026-09-29",
+   "tied_with_leader": true
+  },
+  {
+   "name": "GPT-6.1 Terra",
+   "org": "OpenAI",
+   "eci": 167.3,
+   "low": 164.5,
+   "high": 170.5,
+   "open": false,
+   "date": "2026-10-26",
+   "tied_with_leader": true
+  },
+  {
+   "name": "Claude Fable 5.1",
+   "org": "Anthropic",
+   "eci": 166.9,
+   "low": 164.3,
+   "high": 169.9,
+   "open": false,
+   "date": "2026-09-01",
+   "tied_with_leader": true
+  },
+  {
+   "name": "Gemini 4 Hydrogen",
+   "org": "Google",
+   "eci": 166.5,
+   "low": 163.7,
+   "high": 169.6,
+   "open": false,
+   "date": "2026-11-12",
+   "tied_with_leader": false
+  },
+  {
+   "name": "Gemini 4 Argon",
+   "org": "Google",
+   "eci": 166.5,
+   "low": 163.8,
+   "high": 169.5,
+   "open": false,
+   "date": "2026-10-13",
+   "tied_with_leader": false
+  },
+  {
+   "name": "Claude Sonnet 5.5",
+   "org": "Anthropic",
+   "eci": 166.4,
+   "low": 163.8,
+   "high": 169.4,
+   "open": false,
+   "date": "2026-09-28",
+   "tied_with_leader": false
+  }
+ ]
+}
