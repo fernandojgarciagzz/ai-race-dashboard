@@ -156,7 +156,7 @@ function drawLeaderboard() {
     margin: { l: 8, r: 24, t: 36, b: 44 },
     yaxis: { type: "category", categoryorder: "array", categoryarray: order, showgrid: false,
              tickfont: { size: 12, color: css("--ink") } },
-    xaxis: { title: { text: "Capability (ECI), with 90% confidence range" } },
+    xaxis: { title: { text: isNarrow() ? "ECI, 90% range" : "Capability (ECI), with 90% confidence range" } },
     shapes: [{
       type: "rect", xref: "x", yref: "paper", x0: leader.low, x1: leader.high, y0: 0, y1: 1,
       fillcolor: css("--grid"), opacity: 0.6, line: { width: 0 }, layer: "below",
@@ -193,7 +193,7 @@ function drawGap() {
   const layout = merge(baseLayout(), {
     margin: { l: 56, r: 88, t: 24, b: 44 },
     hovermode: "x",
-    xaxis: { type: "date", showgrid: false },
+    xaxis: { type: "date", showgrid: false, range: [pts[0].date, last.date] },
     yaxis: { title: { text: "Months behind" }, rangemode: "tozero" },
     annotations,
   });
