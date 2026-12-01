@@ -14,6 +14,27 @@ const pct = (v, d = 0) => `${(v * 100).toFixed(d)}%`;
 const money = (v) => (v < 1 ? `$${v.toFixed(2)}` : `$${v.toFixed(v < 10 ? 2 : 0)}`);
 const isNarrow = () => window.innerWidth < 640;
 
+// Date axis that always ends on the current month, so the chart reads as up to date
+// (Plotly's automatic ticks stop at the last half-year, e.g. "Jul 2026" in December).
+// Regular ticks every 6 months (12 on phones); a tick too close to today is dropped
+// so the labels never collide.
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+function dateAxis(start, end) {
+  const s = new Date(`${start}T00:00:00Z`), e = new Date(`${end}T00:00:00Z`);
+  const step = isNarrow() ? 12 : 6;
+  const fmt = (d) => (isNarrow() ? `${d.getUTCFullYear()}` : `${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`);
+  const vals = [], text = [];
+  const t = new Date(Date.UTC(s.getUTCFullYear(), Math.ceil(s.getUTCMonth() / step) * step, 1));
+  while (t <= e) {
+    if ((e - t) / 864e5 > (isNarrow() ? 150 : 75)) { vals.push(t.toISOString().slice(0, 10)); text.push(fmt(t)); }
+    t.setUTCMonth(t.getUTCMonth() + step);
+  }
+  vals.push(end);
+  text.push(isNarrow() ? `Now` : `<b>${MONTHS[e.getUTCMonth()]} ${e.getUTCFullYear()}</b>`);
+  const pad = new Date(e.getTime() + 20 * 864e5).toISOString().slice(0, 10); // room for the last marker
+  return { type: "date", range: [start, pad], tickvals: vals, ticktext: text, showgrid: false };
+}
+
 const LAB_VAR = { Anthropic: "--anthropic", Google: "--google", OpenAI: "--openai" };
 const labColor = (org) => (LAB_VAR[org] ? css(LAB_VAR[org]) : css("--neutral-mark"));
 
@@ -109,13 +130,13 @@ function drawFrontier() {
   const pick = ["GPT-4 (Mar 2023)", "o1", "GPT-5"];
   const annotations = recs
     .filter((r, i) => pick.includes(r.name) || i === recs.length - 1)
-    .filter((r, i, all) => !isNarrow() || i === all.length - 1 || r.name === "GPT-5")
+    .filter((r, i, all) => !isNarrow() || i === all.length - 1)
     .map((r, i, all) => (i === all.length - 1
       ? label(r.date, r.eci, `<b>${r.name}</b>`, { xanchor: "right", xshift: -10, yshift: 12 })
       : label(r.date, r.eci, r.name, { xanchor: "left", xshift: -4, yshift: 14, font: { size: 11, color: css("--ink-2") } })));
 
   const layout = merge(baseLayout(), {
-    xaxis: { type: "date", range: ["2023-01-01", d.today], showgrid: false },
+    xaxis: dateAxis("2023-01-01", d.today),
     yaxis: { title: { text: "Capability (ECI)" } },
     annotations,
   });
@@ -193,7 +214,7 @@ function drawGap() {
   const layout = merge(baseLayout(), {
     margin: { l: 56, r: 88, t: 24, b: 44 },
     hovermode: "x",
-    xaxis: { type: "date", showgrid: false, range: [pts[0].date, last.date] },
+    xaxis: dateAxis(`${pts[0].date.slice(0, 8)}01`, last.date),
     yaxis: { title: { text: "Months behind" }, rangemode: "tozero" },
     annotations,
   });
