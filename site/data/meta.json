@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-03 11:40 UTC",
+ "fetched_at": "2026-12-04 18:02 UTC",
  "sources": {
   "eci": {
    "as_of": "2026-11-20",
    "models": 264
   },
   "usage": {
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-03"
   },
   "chips": {
    "as_of": "2026 Q2"
