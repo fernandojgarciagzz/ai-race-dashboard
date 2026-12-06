@@ -1,5 +1,5 @@
 {
- "headline": "The best open model, Kimi K3.1 Pro, is 7 months behind closed models. In 12 of the last 12 months the best open model was Chinese: the open-source race is the China race.",
+ "headline": "The best open model, Kimi K3.1 Pro, is 8 months behind closed models. In 12 of the last 12 months the best open model was Chinese: the open-source race is the China race.",
  "open_vs_closed": [
   {
    "date": "2024-01-31",
@@ -282,8 +282,8 @@
    "chaser_country": "China"
   },
   {
-   "date": "2026-12-05",
-   "months": 7.4,
+   "date": "2026-12-06",
+   "months": 7.5,
    "chaser_best": "Kimi K3.1 Pro",
    "chaser_eci": 160.9,
    "chaser_org": "Moonshot",
@@ -572,8 +572,8 @@
    "chaser_country": "China"
   },
   {
-   "date": "2026-12-05",
-   "months": 7.4,
+   "date": "2026-12-06",
+   "months": 7.5,
    "chaser_best": "Kimi K3.1 Pro",
    "chaser_eci": 160.9,
    "chaser_org": "Moonshot",

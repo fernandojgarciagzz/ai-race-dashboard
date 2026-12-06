@@ -1,7 +1,7 @@
 {
  "headline": "GPT-6.1 Sol gets within 5 points of the top model for 4x less ($4.00 vs $16.00 per million tokens).",
  "matched": 99,
- "candidates": 129,
+ "candidates": 128,
  "rows": [
   {
    "name": "gpt-oss-20b",
@@ -22,22 +22,22 @@
    "id": "deepseek/deepseek-v4.1-flash-1017"
   },
   {
-   "name": "Qwen3.5-9B",
-   "org": "Alibaba",
-   "eci": 139.5,
-   "price": 0.0915,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen3.5-9b"
-  },
-  {
    "name": "DeepSeek V4 Flash 0731",
    "org": "DeepSeek",
    "eci": 154.3,
-   "price": 0.1018,
+   "price": 0.09,
    "open": true,
    "frontier": false,
    "id": "deepseek/deepseek-v4-flash-0731"
+  },
+  {
+   "name": "Qwen3.5-9B",
+   "org": "Alibaba",
+   "eci": 139.5,
+   "price": 0.0928,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen3.5-9b"
   },
   {
    "name": "Inkling 2 Mini",
@@ -124,7 +124,7 @@
    "name": "Qwen 3.6 35B-A3B",
    "org": "Alibaba",
    "eci": 144.1,
-   "price": 0.2645,
+   "price": 0.2893,
    "open": true,
    "frontier": false,
    "id": "qwen/qwen3.6-35b-a3b"
@@ -511,7 +511,7 @@
    "name": "Kimi K3.1 Pro",
    "org": "Moonshot",
    "eci": 160.9,
-   "price": 2.3898,
+   "price": 2.2148,
    "open": true,
    "frontier": false,
    "id": "moonshotai/kimi-k3.1-pro"
