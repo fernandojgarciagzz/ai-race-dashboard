@@ -1,34 +1,25 @@
 {
  "headline": "GPT-6.1 Sol gets within 5 points of the top model for 4x less ($4.00 vs $16.00 per million tokens).",
- "matched": 98,
- "candidates": 127,
+ "matched": 101,
+ "candidates": 132,
  "rows": [
   {
-   "name": "Gemma 4 26B A4B",
-   "org": "Google",
-   "eci": 141.6,
-   "price": 0.0548,
-   "open": true,
+   "name": "Qwen4-35B-A3B",
+   "org": "Alibaba",
+   "eci": 151.3,
+   "price": 0.054,
+   "open": false,
    "frontier": true,
-   "id": "google/gemma-4-26b-a4b-it"
+   "id": "qwen/qwen4-35b-a3b"
   },
   {
    "name": "gpt-oss-20b",
    "org": "OpenAI",
-   "eci": 135.0,
+   "eci": 135.1,
    "price": 0.055,
    "open": true,
    "frontier": false,
    "id": "openai/gpt-oss-20b"
-  },
-  {
-   "name": "DeepSeek V4.1 Flash",
-   "org": "DeepSeek",
-   "eci": 156.9,
-   "price": 0.0872,
-   "open": true,
-   "frontier": true,
-   "id": "deepseek/deepseek-v4.1-flash"
   },
   {
    "name": "DeepSeek V4 Flash 0731",
@@ -36,14 +27,14 @@
    "eci": 154.3,
    "price": 0.09,
    "open": true,
-   "frontier": false,
+   "frontier": true,
    "id": "deepseek/deepseek-v4-flash-0731"
   },
   {
    "name": "Qwen3.5-9B",
    "org": "Alibaba",
-   "eci": 139.5,
-   "price": 0.095,
+   "eci": 139.6,
+   "price": 0.0928,
    "open": true,
    "frontier": false,
    "id": "qwen/qwen3.5-9b"
@@ -51,47 +42,65 @@
   {
    "name": "DeepSeek V4.1 Flash 1017",
    "org": "DeepSeek",
-   "eci": 159.2,
+   "eci": 158.8,
    "price": 0.0963,
    "open": true,
    "frontier": true,
    "id": "deepseek/deepseek-v4.1-flash-1017"
   },
   {
+   "name": "Gemma 4 26B A4B",
+   "org": "Google",
+   "eci": 141.8,
+   "price": 0.1013,
+   "open": true,
+   "frontier": false,
+   "id": "google/gemma-4-26b-a4b-it"
+  },
+  {
    "name": "Inkling 2 Mini",
    "org": "Thinking Machines",
-   "eci": 151.7,
+   "eci": 151.6,
    "price": 0.105,
    "open": true,
    "frontier": false,
    "id": "thinkingmachines/inkling-2-mini"
   },
   {
+   "name": "GLM-5.3-Flash",
+   "org": "Z.ai",
+   "eci": 153.7,
+   "price": 0.1155,
+   "open": true,
+   "frontier": false,
+   "id": "z-ai/glm-5.3-flash"
+  },
+  {
    "name": "GPT-5 nano",
    "org": "OpenAI",
-   "eci": 139.2,
+   "eci": 139.3,
    "price": 0.1375,
    "open": false,
    "frontier": false,
    "id": "openai/gpt-5-nano"
   },
   {
+   "name": "DeepSeek V4.1 Flash",
+   "org": "DeepSeek",
+   "eci": 156.8,
+   "price": 0.1575,
+   "open": true,
+   "frontier": false,
+   "id": "deepseek/deepseek-v4.1-flash"
+  },
+  {
    "name": "gpt-oss-120b",
    "org": "OpenAI",
-   "eci": 140.3,
+   "eci": 140.2,
    "price": 0.1575,
    "open": true,
    "frontier": false,
    "id": "openai/gpt-oss-120b"
-  },
-  {
-   "name": "GLM-5.3-Flash",
-   "org": "Z.ai",
-   "eci": 153.6,
-   "price": 0.1638,
-   "open": true,
-   "frontier": false,
-   "id": "z-ai/glm-5.3-flash"
   },
   {
    "name": "Claude Haiku 5.5",
@@ -105,7 +114,7 @@
   {
    "name": "Muse Ember",
    "org": "Meta",
-   "eci": 158.1,
+   "eci": 158.3,
    "price": 0.2,
    "open": false,
    "frontier": false,
@@ -114,11 +123,20 @@
   {
    "name": "GPT-6 Luna",
    "org": "OpenAI",
-   "eci": 156.4,
+   "eci": 156.7,
    "price": 0.2,
    "open": false,
    "frontier": false,
    "id": "openai/gpt-6-luna"
+  },
+  {
+   "name": "Qwen 3.6 35B-A3B",
+   "org": "Alibaba",
+   "eci": 144.2,
+   "price": 0.305,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen3.6-35b-a3b"
   },
   {
    "name": "DeepSeek-V3.2-Exp",
@@ -128,15 +146,6 @@
    "open": true,
    "frontier": false,
    "id": "deepseek/deepseek-v3.2-exp"
-  },
-  {
-   "name": "Qwen 3.6 35B-A3B",
-   "org": "Alibaba",
-   "eci": 144.1,
-   "price": 0.315,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen3.6-35b-a3b"
   },
   {
    "name": "DeepSeek-V3.2",
@@ -157,9 +166,18 @@
    "id": "qwen/qwen3.5-35b-a3b"
   },
   {
+   "name": "Qwen 3.8 27B",
+   "org": "Alibaba",
+   "eci": 151.3,
+   "price": 0.3675,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen3.8-27b"
+  },
+  {
    "name": "Qwen3.7-Plus",
    "org": "Alibaba",
-   "eci": 147.9,
+   "eci": 148.0,
    "price": 0.3858,
    "open": false,
    "frontier": false,
@@ -168,7 +186,7 @@
   {
    "name": "GLM-5.3",
    "org": "Z.ai",
-   "eci": 156.9,
+   "eci": 157.0,
    "price": 0.4023,
    "open": true,
    "frontier": false,
@@ -177,7 +195,7 @@
   {
    "name": "Qwen 3.6 Flash",
    "org": "Alibaba",
-   "eci": 143.8,
+   "eci": 143.9,
    "price": 0.4219,
    "open": false,
    "frontier": false,
@@ -186,7 +204,7 @@
   {
    "name": "DeepSeek-V3.1",
    "org": "DeepSeek",
-   "eci": 140.8,
+   "eci": 140.9,
    "price": 0.425,
    "open": true,
    "frontier": false,
@@ -195,7 +213,7 @@
   {
    "name": "GPT-5.6 Luna",
    "org": "OpenAI",
-   "eci": 156.7,
+   "eci": 156.8,
    "price": 0.45,
    "open": false,
    "frontier": false,
@@ -204,16 +222,25 @@
   {
    "name": "GPT-5.4 Nano",
    "org": "OpenAI",
-   "eci": 146.4,
+   "eci": 146.5,
    "price": 0.4625,
    "open": false,
    "frontier": false,
    "id": "openai/gpt-5.4-nano"
   },
   {
+   "name": "Inkling 2 Small",
+   "org": "Thinking Machines",
+   "eci": 158.8,
+   "price": 0.475,
+   "open": true,
+   "frontier": false,
+   "id": "thinkingmachines/inkling-2-small"
+  },
+  {
    "name": "MiniMax-M3",
    "org": "MiniMax",
-   "eci": 147.8,
+   "eci": 148.9,
    "price": 0.525,
    "open": true,
    "frontier": false,
@@ -222,25 +249,16 @@
   {
    "name": "Nemotron 3 Ultra",
    "org": "Nvidia",
-   "eci": 147.0,
+   "eci": 147.3,
    "price": 0.525,
    "open": true,
    "frontier": false,
    "id": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
-   "name": "Qwen 3.8 27B",
-   "org": "Alibaba",
-   "eci": 152.6,
-   "price": 0.535,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen3.8-27b"
-  },
-  {
    "name": "Gemini 3.1 Flash-Lite",
    "org": "Google",
-   "eci": 145.0,
+   "eci": 144.6,
    "price": 0.5625,
    "open": false,
    "frontier": false,
@@ -249,7 +267,7 @@
   {
    "name": "Inkling-Small",
    "org": "Thinking Machines",
-   "eci": 150.7,
+   "eci": 150.8,
    "price": 0.6375,
    "open": true,
    "frontier": false,
@@ -258,7 +276,7 @@
   {
    "name": "GPT-5 mini",
    "org": "OpenAI",
-   "eci": 146.0,
+   "eci": 146.1,
    "price": 0.6875,
    "open": false,
    "frontier": false,
@@ -294,7 +312,7 @@
   {
    "name": "Gemini 3.5 Flash-Lite",
    "org": "Google",
-   "eci": 145.6,
+   "eci": 145.5,
    "price": 0.85,
    "open": false,
    "frontier": false,
@@ -303,7 +321,7 @@
   {
    "name": "DeepSeek V4 Pro 0813",
    "org": "DeepSeek",
-   "eci": 155.8,
+   "eci": 155.9,
    "price": 0.9125,
    "open": true,
    "frontier": false,
@@ -321,7 +339,7 @@
   {
    "name": "Mistral Large 4",
    "org": "Mistral",
-   "eci": 154.5,
+   "eci": 154.9,
    "price": 1.05,
    "open": true,
    "frontier": false,
@@ -337,9 +355,18 @@
    "id": "qwen/qwen3.5-397b-a17b"
   },
   {
+   "name": "Kimi K2.6",
+   "org": "Moonshot",
+   "eci": 151.8,
+   "price": 1.34,
+   "open": true,
+   "frontier": false,
+   "id": "moonshotai/kimi-k2.6"
+  },
+  {
    "name": "Kimi K2.7 Code",
    "org": "Moonshot",
-   "eci": 151.1,
+   "eci": 151.2,
    "price": 1.3475,
    "open": true,
    "frontier": false,
@@ -348,7 +375,7 @@
   {
    "name": "GLM-5.1",
    "org": "Z.ai",
-   "eci": 150.6,
+   "eci": 150.7,
    "price": 1.4426,
    "open": true,
    "frontier": false,
@@ -357,7 +384,7 @@
   {
    "name": "GLM-5.2",
    "org": "Z.ai",
-   "eci": 153.0,
+   "eci": 153.1,
    "price": 1.4553,
    "open": true,
    "frontier": false,
@@ -373,6 +400,15 @@
    "id": "google/gemini-3.7-flash"
   },
   {
+   "name": "Amazon Ergo",
+   "org": "Amazon",
+   "eci": 157.8,
+   "price": 1.5,
+   "open": true,
+   "frontier": false,
+   "id": "amazon/ergo-1.0"
+  },
+  {
    "name": "Gemini 3.6 Flash",
    "org": "Google",
    "eci": 155.1,
@@ -384,7 +420,7 @@
   {
    "name": "GLM-5",
    "org": "Z.ai",
-   "eci": 146.4,
+   "eci": 146.5,
    "price": 1.55,
    "open": true,
    "frontier": false,
@@ -411,25 +447,16 @@
   {
    "name": "GPT-5.4 Mini",
    "org": "OpenAI",
-   "eci": 149.4,
+   "eci": 149.5,
    "price": 1.6875,
    "open": false,
    "frontier": false,
    "id": "openai/gpt-5.4-mini"
   },
   {
-   "name": "Kimi K2.6",
-   "org": "Moonshot",
-   "eci": 151.7,
-   "price": 1.7125,
-   "open": true,
-   "frontier": false,
-   "id": "moonshotai/kimi-k2.6"
-  },
-  {
    "name": "GPT-6.1 Terra",
    "org": "OpenAI",
-   "eci": 167.1,
+   "eci": 166.8,
    "price": 2.0,
    "open": false,
    "frontier": true,
@@ -438,7 +465,7 @@
   {
    "name": "Muse Spark 1.3",
    "org": "Meta",
-   "eci": 158.1,
+   "eci": 158.3,
    "price": 2.0,
    "open": false,
    "frontier": false,
@@ -447,7 +474,7 @@
   {
    "name": "Muse Spark Open",
    "org": "Meta",
-   "eci": 155.4,
+   "eci": 155.5,
    "price": 2.0,
    "open": true,
    "frontier": false,
@@ -456,7 +483,7 @@
   {
    "name": "Muse Spark 1.2",
    "org": "Meta",
-   "eci": 154.8,
+   "eci": 154.9,
    "price": 2.0,
    "open": false,
    "frontier": false,
@@ -474,7 +501,7 @@
   {
    "name": "Claude Haiku 4.5",
    "org": "Anthropic",
-   "eci": 142.7,
+   "eci": 142.0,
    "price": 2.0,
    "open": false,
    "frontier": false,
@@ -490,10 +517,19 @@
    "id": "qwen/qwen4-max"
   },
   {
+   "name": "GLM-5.4",
+   "org": "Z.ai",
+   "eci": 156.8,
+   "price": 2.15,
+   "open": false,
+   "frontier": false,
+   "id": "z-ai/glm-5.4"
+  },
+  {
    "name": "Inkling",
    "org": "Thinking Machines",
-   "eci": 148.3,
-   "price": 2.2031,
+   "eci": 148.5,
+   "price": 2.15,
    "open": true,
    "frontier": false,
    "id": "thinkingmachines/inkling"
@@ -519,7 +555,7 @@
   {
    "name": "Gemini 4 Hydrogen",
    "org": "Google",
-   "eci": 166.3,
+   "eci": 166.1,
    "price": 3.0,
    "open": false,
    "frontier": false,
@@ -528,7 +564,7 @@
   {
    "name": "Grok 4.6",
    "org": "xAI",
-   "eci": 157.6,
+   "eci": 157.8,
    "price": 3.0,
    "open": false,
    "frontier": false,
@@ -537,7 +573,7 @@
   {
    "name": "Grok 4.7",
    "org": "xAI",
-   "eci": 156.2,
+   "eci": 156.5,
    "price": 3.0,
    "open": false,
    "frontier": false,
@@ -555,7 +591,7 @@
   {
    "name": "Mistral Medium 3.5",
    "org": "Mistral",
-   "eci": 141.6,
+   "eci": 140.2,
    "price": 3.0,
    "open": true,
    "frontier": false,
@@ -591,7 +627,7 @@
   {
    "name": "GPT-6.1 Sol",
    "org": "OpenAI",
-   "eci": 168.3,
+   "eci": 168.0,
    "price": 4.0,
    "open": false,
    "frontier": true,
@@ -600,7 +636,7 @@
   {
    "name": "GPT-6.2 Sol",
    "org": "OpenAI",
-   "eci": 168.1,
+   "eci": 167.6,
    "price": 4.0,
    "open": false,
    "frontier": false,
@@ -609,7 +645,7 @@
   {
    "name": "Claude Sonnet 5.5",
    "org": "Anthropic",
-   "eci": 166.2,
+   "eci": 165.9,
    "price": 4.0,
    "open": false,
    "frontier": false,
@@ -627,7 +663,7 @@
   {
    "name": "Claude Sonnet 5",
    "org": "Anthropic",
-   "eci": 156.8,
+   "eci": 156.7,
    "price": 4.0,
    "open": false,
    "frontier": false,
@@ -645,7 +681,7 @@
   {
    "name": "GPT-5.6 Terra",
    "org": "OpenAI",
-   "eci": 160.6,
+   "eci": 160.7,
    "price": 4.5,
    "open": false,
    "frontier": false,
@@ -672,7 +708,7 @@
   {
    "name": "Gemini 4 Neon",
    "org": "Google",
-   "eci": 171.6,
+   "eci": 170.8,
    "price": 6.0,
    "open": false,
    "frontier": true,
@@ -681,7 +717,7 @@
   {
    "name": "Claude Sonnet 4.6",
    "org": "Anthropic",
-   "eci": 152.7,
+   "eci": 152.8,
    "price": 6.0,
    "open": false,
    "frontier": false,
@@ -699,7 +735,7 @@
   {
    "name": "Gemini 4 Carbon",
    "org": "Google",
-   "eci": 168.9,
+   "eci": 168.4,
    "price": 8.0,
    "open": false,
    "frontier": false,
@@ -708,7 +744,7 @@
   {
    "name": "Claude Opus 5.5",
    "org": "Anthropic",
-   "eci": 168.3,
+   "eci": 167.9,
    "price": 8.0,
    "open": false,
    "frontier": false,
@@ -717,7 +753,7 @@
   {
    "name": "Gemini 4 Argon",
    "org": "Google",
-   "eci": 166.3,
+   "eci": 165.9,
    "price": 8.0,
    "open": false,
    "frontier": false,
@@ -726,7 +762,7 @@
   {
    "name": "Muse Wonder",
    "org": "Meta",
-   "eci": 161.7,
+   "eci": 161.6,
    "price": 8.0,
    "open": false,
    "frontier": false,
@@ -735,7 +771,7 @@
   {
    "name": "Claude Opus 5",
    "org": "Anthropic",
-   "eci": 164.4,
+   "eci": 164.2,
    "price": 10.0,
    "open": false,
    "frontier": false,
@@ -780,7 +816,7 @@
   {
    "name": "GPT-5.5",
    "org": "OpenAI",
-   "eci": 160.1,
+   "eci": 160.0,
    "price": 11.25,
    "open": false,
    "frontier": false,
@@ -789,7 +825,7 @@
   {
    "name": "GPT-5.6 Sol",
    "org": "OpenAI",
-   "eci": 162.8,
+   "eci": 162.7,
    "price": 12.375,
    "open": false,
    "frontier": false,
@@ -798,7 +834,7 @@
   {
    "name": "Claude Fable 5.2",
    "org": "Anthropic",
-   "eci": 172.9,
+   "eci": 172.3,
    "price": 16.0,
    "open": false,
    "frontier": true,
@@ -807,7 +843,7 @@
   {
    "name": "GPT-6.2 Astra",
    "org": "OpenAI",
-   "eci": 171.4,
+   "eci": 170.8,
    "price": 16.0,
    "open": false,
    "frontier": false,
@@ -816,7 +852,7 @@
   {
    "name": "GPT-6 Astra",
    "org": "OpenAI",
-   "eci": 168.9,
+   "eci": 168.5,
    "price": 20.0,
    "open": false,
    "frontier": false,
@@ -825,7 +861,7 @@
   {
    "name": "Claude Fable 5.1",
    "org": "Anthropic",
-   "eci": 166.7,
+   "eci": 166.4,
    "price": 20.0,
    "open": false,
    "frontier": false,
@@ -834,7 +870,7 @@
   {
    "name": "Claude Fable 5",
    "org": "Anthropic",
-   "eci": 163.9,
+   "eci": 163.8,
    "price": 20.0,
    "open": false,
    "frontier": false,
@@ -848,15 +884,6 @@
    "open": false,
    "frontier": false,
    "id": "anthropic/claude-opus-4.1"
-  },
-  {
-   "name": "GPT-5 Pro",
-   "org": "OpenAI",
-   "eci": 151.3,
-   "price": 41.25,
-   "open": false,
-   "frontier": false,
-   "id": "openai/gpt-5-pro"
   },
   {
    "name": "GPT-5.2 Pro",
