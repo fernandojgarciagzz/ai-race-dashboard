@@ -22,13 +22,22 @@
    "id": "openai/gpt-oss-20b"
   },
   {
-   "name": "DeepSeek V4.1 Flash",
-   "org": "DeepSeek",
-   "eci": 156.8,
-   "price": 0.0872,
+   "name": "GLM-5.3-Flash",
+   "org": "Z.ai",
+   "eci": 153.7,
+   "price": 0.0775,
    "open": true,
    "frontier": true,
-   "id": "deepseek/deepseek-v4.1-flash"
+   "id": "z-ai/glm-5.3-flash"
+  },
+  {
+   "name": "Qwen3.5-9B",
+   "org": "Alibaba",
+   "eci": 139.6,
+   "price": 0.0893,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen3.5-9b"
   },
   {
    "name": "DeepSeek V4 Flash 0731",
@@ -36,35 +45,8 @@
    "eci": 154.3,
    "price": 0.09,
    "open": true,
-   "frontier": false,
+   "frontier": true,
    "id": "deepseek/deepseek-v4-flash-0731"
-  },
-  {
-   "name": "Qwen3.5-9B",
-   "org": "Alibaba",
-   "eci": 139.6,
-   "price": 0.095,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen3.5-9b"
-  },
-  {
-   "name": "Gemma 4 26B A4B",
-   "org": "Google",
-   "eci": 141.8,
-   "price": 0.1013,
-   "open": true,
-   "frontier": false,
-   "id": "google/gemma-4-26b-a4b-it"
-  },
-  {
-   "name": "GLM-5.3-Flash",
-   "org": "Z.ai",
-   "eci": 153.7,
-   "price": 0.1155,
-   "open": true,
-   "frontier": false,
-   "id": "z-ai/glm-5.3-flash"
   },
   {
    "name": "Inkling 2 Mini",
@@ -76,6 +58,15 @@
    "id": "thinkingmachines/inkling-2-mini"
   },
   {
+   "name": "Gemma 4 26B A4B",
+   "org": "Google",
+   "eci": 141.8,
+   "price": 0.135,
+   "open": true,
+   "frontier": false,
+   "id": "google/gemma-4-26b-a4b-it"
+  },
+  {
    "name": "GPT-5 nano",
    "org": "OpenAI",
    "eci": 139.3,
@@ -83,6 +74,24 @@
    "open": false,
    "frontier": false,
    "id": "openai/gpt-5-nano"
+  },
+  {
+   "name": "DeepSeek V4.1 Flash 1017",
+   "org": "DeepSeek",
+   "eci": 158.8,
+   "price": 0.152,
+   "open": true,
+   "frontier": true,
+   "id": "deepseek/deepseek-v4.1-flash-1017"
+  },
+  {
+   "name": "DeepSeek V4.1 Flash",
+   "org": "DeepSeek",
+   "eci": 156.8,
+   "price": 0.1575,
+   "open": true,
+   "frontier": false,
+   "id": "deepseek/deepseek-v4.1-flash"
   },
   {
    "name": "gpt-oss-120b",
@@ -121,15 +130,6 @@
    "id": "openai/gpt-6-luna"
   },
   {
-   "name": "DeepSeek V4.1 Flash 1017",
-   "org": "DeepSeek",
-   "eci": 158.8,
-   "price": 0.2625,
-   "open": true,
-   "frontier": false,
-   "id": "deepseek/deepseek-v4.1-flash-1017"
-  },
-  {
    "name": "DeepSeek-V3.2-Exp",
    "org": "DeepSeek",
    "eci": 144.4,
@@ -142,7 +142,7 @@
    "name": "Qwen 3.6 35B-A3B",
    "org": "Alibaba",
    "eci": 144.2,
-   "price": 0.315,
+   "price": 0.3073,
    "open": true,
    "frontier": false,
    "id": "qwen/qwen3.6-35b-a3b"
@@ -166,13 +166,13 @@
    "id": "qwen/qwen3.5-35b-a3b"
   },
   {
-   "name": "Qwen3.7-Plus",
+   "name": "Qwen 3.8 27B",
    "org": "Alibaba",
-   "eci": 148.0,
-   "price": 0.3858,
-   "open": false,
+   "eci": 151.3,
+   "price": 0.4012,
+   "open": true,
    "frontier": false,
-   "id": "qwen/qwen3.7-plus"
+   "id": "qwen/qwen3.8-27b"
   },
   {
    "name": "GLM-5.3",
@@ -245,6 +245,15 @@
    "open": true,
    "frontier": false,
    "id": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "name": "Qwen3.7-Plus",
+   "org": "Alibaba",
+   "eci": 148.0,
+   "price": 0.56,
+   "open": false,
+   "frontier": false,
+   "id": "qwen/qwen3.7-plus"
   },
   {
    "name": "Gemini 3.1 Flash-Lite",
@@ -346,15 +355,6 @@
    "id": "z-ai/glm-5.2"
   },
   {
-   "name": "Qwen 3.8 27B",
-   "org": "Alibaba",
-   "eci": 151.3,
-   "price": 1.0875,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen3.8-27b"
-  },
-  {
    "name": "Kimi K2.6",
    "org": "Moonshot",
    "eci": 151.8,
@@ -380,15 +380,6 @@
    "open": true,
    "frontier": false,
    "id": "qwen/qwen3.5-397b-a17b"
-  },
-  {
-   "name": "GLM-5.1",
-   "org": "Z.ai",
-   "eci": 150.7,
-   "price": 1.4426,
-   "open": true,
-   "frontier": false,
-   "id": "z-ai/glm-5.1"
   },
   {
    "name": "Gemini 3.7 Flash",
@@ -526,6 +517,15 @@
    "id": "z-ai/glm-5.4"
   },
   {
+   "name": "GLM-5.1",
+   "org": "Z.ai",
+   "eci": 150.7,
+   "price": 2.15,
+   "open": true,
+   "frontier": false,
+   "id": "z-ai/glm-5.1"
+  },
+  {
    "name": "Inkling",
    "org": "Thinking Machines",
    "eci": 148.5,
@@ -533,6 +533,15 @@
    "open": true,
    "frontier": false,
    "id": "thinkingmachines/inkling"
+  },
+  {
+   "name": "Kimi K3.1 Pro",
+   "org": "Moonshot",
+   "eci": 160.9,
+   "price": 2.1825,
+   "open": true,
+   "frontier": false,
+   "id": "moonshotai/kimi-k3.1-pro"
   },
   {
    "name": "Qwen3.7-Max",
@@ -544,15 +553,6 @@
    "id": "qwen/qwen3.7-max"
   },
   {
-   "name": "Kimi K3.1 Pro",
-   "org": "Moonshot",
-   "eci": 160.9,
-   "price": 2.2148,
-   "open": true,
-   "frontier": false,
-   "id": "moonshotai/kimi-k3.1-pro"
-  },
-  {
    "name": "Gemini 4 Hydrogen",
    "org": "Google",
    "eci": 166.1,
@@ -560,15 +560,6 @@
    "open": false,
    "frontier": false,
    "id": "google/gemini-4-hydrogen"
-  },
-  {
-   "name": "Kimi K3",
-   "org": "Moonshot",
-   "eci": 158.4,
-   "price": 3.0,
-   "open": true,
-   "frontier": false,
-   "id": "moonshotai/kimi-k3"
   },
   {
    "name": "Grok 4.6",
@@ -677,6 +668,15 @@
    "open": false,
    "frontier": false,
    "id": "anthropic/claude-sonnet-5"
+  },
+  {
+   "name": "Kimi K3",
+   "org": "Moonshot",
+   "eci": 158.4,
+   "price": 4.119,
+   "open": true,
+   "frontier": false,
+   "id": "moonshotai/kimi-k3"
   },
   {
    "name": "GPT-5.6 Terra",
@@ -814,6 +814,15 @@
    "id": "anthropic/claude-opus-4.5"
   },
   {
+   "name": "GPT-5.6 Sol",
+   "org": "OpenAI",
+   "eci": 162.7,
+   "price": 11.25,
+   "open": false,
+   "frontier": false,
+   "id": "openai/gpt-5.6-sol"
+  },
+  {
    "name": "GPT-5.5",
    "org": "OpenAI",
    "eci": 160.0,
@@ -821,15 +830,6 @@
    "open": false,
    "frontier": false,
    "id": "openai/gpt-5.5"
-  },
-  {
-   "name": "GPT-5.6 Sol",
-   "org": "OpenAI",
-   "eci": 162.7,
-   "price": 12.375,
-   "open": false,
-   "frontier": false,
-   "id": "openai/gpt-5.6-sol"
   },
   {
    "name": "Claude Fable 5.2",
