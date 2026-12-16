@@ -5,7 +5,7 @@
    "date": "2024-01-31",
    "months": 10.6,
    "chaser_best": "Mixtral 8x7B",
-   "chaser_eci": 113.3,
+   "chaser_eci": 113.4,
    "chaser_org": "Mistral",
    "chaser_country": "Other"
   },
@@ -13,7 +13,7 @@
    "date": "2024-02-29",
    "months": 11.6,
    "chaser_best": "Mixtral 8x7B",
-   "chaser_eci": 113.3,
+   "chaser_eci": 113.4,
    "chaser_org": "Mistral",
    "chaser_country": "Other"
   },
@@ -21,7 +21,7 @@
    "date": "2024-03-31",
    "months": 12.6,
    "chaser_best": "Mixtral 8x7B",
-   "chaser_eci": 113.3,
+   "chaser_eci": 113.4,
    "chaser_org": "Mistral",
    "chaser_country": "Other"
   },
@@ -29,7 +29,7 @@
    "date": "2024-04-30",
    "months": 13.6,
    "chaser_best": "Llama 3-70B",
-   "chaser_eci": 121.5,
+   "chaser_eci": 121.6,
    "chaser_org": "Meta",
    "chaser_country": "US"
   },
@@ -37,7 +37,7 @@
    "date": "2024-05-31",
    "months": 14.6,
    "chaser_best": "Llama 3-70B",
-   "chaser_eci": 121.5,
+   "chaser_eci": 121.6,
    "chaser_org": "Meta",
    "chaser_country": "US"
   },
@@ -133,7 +133,7 @@
    "date": "2025-05-31",
    "months": 5.4,
    "chaser_best": "DeepSeek-R1 (May 2025)",
-   "chaser_eci": 140.7,
+   "chaser_eci": 140.8,
    "chaser_org": "DeepSeek",
    "chaser_country": "China"
   },
@@ -141,7 +141,7 @@
    "date": "2025-06-30",
    "months": 6.4,
    "chaser_best": "DeepSeek-R1 (May 2025)",
-   "chaser_eci": 140.7,
+   "chaser_eci": 140.8,
    "chaser_org": "DeepSeek",
    "chaser_country": "China"
   },
@@ -269,7 +269,7 @@
    "date": "2026-10-31",
    "months": 6.3,
    "chaser_best": "Kimi K3.1 Pro",
-   "chaser_eci": 160.9,
+   "chaser_eci": 160.8,
    "chaser_org": "Moonshot",
    "chaser_country": "China"
   },
@@ -277,15 +277,15 @@
    "date": "2026-11-30",
    "months": 7.3,
    "chaser_best": "Kimi K3.1 Pro",
-   "chaser_eci": 160.9,
+   "chaser_eci": 160.8,
    "chaser_org": "Moonshot",
    "chaser_country": "China"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "months": 7.8,
    "chaser_best": "Kimi K3.1 Pro",
-   "chaser_eci": 160.9,
+   "chaser_eci": 160.8,
    "chaser_org": "Moonshot",
    "chaser_country": "China"
   }
@@ -295,7 +295,7 @@
    "date": "2024-01-31",
    "months": 10.6,
    "chaser_best": "Qwen-14B",
-   "chaser_eci": 102.2,
+   "chaser_eci": 102.4,
    "chaser_org": "Alibaba",
    "chaser_country": "China"
   },
@@ -303,7 +303,7 @@
    "date": "2024-02-29",
    "months": 11.6,
    "chaser_best": "Qwen-14B",
-   "chaser_eci": 102.2,
+   "chaser_eci": 102.4,
    "chaser_org": "Alibaba",
    "chaser_country": "China"
   },
@@ -311,7 +311,7 @@
    "date": "2024-03-31",
    "months": 12.6,
    "chaser_best": "Qwen-14B",
-   "chaser_eci": 102.2,
+   "chaser_eci": 102.4,
    "chaser_org": "Alibaba",
    "chaser_country": "China"
   },
@@ -319,7 +319,7 @@
    "date": "2024-04-30",
    "months": 13.6,
    "chaser_best": "Qwen-14B",
-   "chaser_eci": 102.2,
+   "chaser_eci": 102.4,
    "chaser_org": "Alibaba",
    "chaser_country": "China"
   },
@@ -327,7 +327,7 @@
    "date": "2024-05-31",
    "months": 14.6,
    "chaser_best": "DeepSeek-V2 (MoE-236B, May 2024)",
-   "chaser_eci": 120.8,
+   "chaser_eci": 120.9,
    "chaser_org": "DeepSeek",
    "chaser_country": "China"
   },
@@ -423,7 +423,7 @@
    "date": "2025-05-31",
    "months": 5.4,
    "chaser_best": "DeepSeek-R1 (May 2025)",
-   "chaser_eci": 140.7,
+   "chaser_eci": 140.8,
    "chaser_org": "DeepSeek",
    "chaser_country": "China"
   },
@@ -431,7 +431,7 @@
    "date": "2025-06-30",
    "months": 6.4,
    "chaser_best": "DeepSeek-R1 (May 2025)",
-   "chaser_eci": 140.7,
+   "chaser_eci": 140.8,
    "chaser_org": "DeepSeek",
    "chaser_country": "China"
   },
@@ -559,7 +559,7 @@
    "date": "2026-10-31",
    "months": 6.3,
    "chaser_best": "Kimi K3.1 Pro",
-   "chaser_eci": 160.9,
+   "chaser_eci": 160.8,
    "chaser_org": "Moonshot",
    "chaser_country": "China"
   },
@@ -567,15 +567,15 @@
    "date": "2026-11-30",
    "months": 7.3,
    "chaser_best": "Kimi K3.1 Pro",
-   "chaser_eci": 160.9,
+   "chaser_eci": 160.8,
    "chaser_org": "Moonshot",
    "chaser_country": "China"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "months": 7.8,
    "chaser_best": "Kimi K3.1 Pro",
-   "chaser_eci": 160.9,
+   "chaser_eci": 160.8,
    "chaser_org": "Moonshot",
    "chaser_country": "China"
   }
