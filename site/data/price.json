@@ -1,6 +1,6 @@
 {
  "headline": "Gemini 4 Neon gets within 5 points of the top model for 3x less ($6.00 vs $16.00 per million tokens).",
- "matched": 102,
+ "matched": 103,
  "candidates": 134,
  "rows": [
   {
@@ -22,15 +22,6 @@
    "id": "openai/gpt-oss-20b"
   },
   {
-   "name": "Qwen3.5-9B",
-   "org": "Alibaba",
-   "eci": 139.6,
-   "price": 0.0825,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen3.5-9b"
-  },
-  {
    "name": "DeepSeek V4 Flash 0731",
    "org": "DeepSeek",
    "eci": 154.3,
@@ -38,6 +29,15 @@
    "open": true,
    "frontier": true,
    "id": "deepseek/deepseek-v4-flash-0731"
+  },
+  {
+   "name": "Qwen3.5-9B",
+   "org": "Alibaba",
+   "eci": 139.6,
+   "price": 0.095,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen3.5-9b"
   },
   {
    "name": "DeepSeek V4.1 Flash 1017",
@@ -85,6 +85,15 @@
    "id": "openai/gpt-5-nano"
   },
   {
+   "name": "Muse Ember 1.1",
+   "org": "Meta",
+   "eci": 160.2,
+   "price": 0.14,
+   "open": false,
+   "frontier": true,
+   "id": "meta/muse-ember-1.1"
+  },
+  {
    "name": "DeepSeek V4.1 Flash",
    "org": "DeepSeek",
    "eci": 156.8,
@@ -108,7 +117,7 @@
    "eci": 160.0,
    "price": 0.2,
    "open": false,
-   "frontier": true,
+   "frontier": false,
    "id": "anthropic/claude-haiku-5.5"
   },
   {
@@ -128,6 +137,15 @@
    "open": false,
    "frontier": false,
    "id": "openai/gpt-6-luna"
+  },
+  {
+   "name": "Qwen3.5-35B-A3B",
+   "org": "Alibaba",
+   "eci": 144.1,
+   "price": 0.2363,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen3.5-35b-a3b"
   },
   {
    "name": "Inkling 2 Small",
@@ -151,7 +169,7 @@
    "name": "Qwen 3.6 35B-A3B",
    "org": "Alibaba",
    "eci": 144.2,
-   "price": 0.3073,
+   "price": 0.315,
    "open": true,
    "frontier": false,
    "id": "qwen/qwen3.6-35b-a3b"
@@ -164,15 +182,6 @@
    "open": true,
    "frontier": false,
    "id": "deepseek/deepseek-v3.2"
-  },
-  {
-   "name": "Qwen3.5-35B-A3B",
-   "org": "Alibaba",
-   "eci": 144.1,
-   "price": 0.3625,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen3.5-35b-a3b"
   },
   {
    "name": "Qwen 3.8 27B",
