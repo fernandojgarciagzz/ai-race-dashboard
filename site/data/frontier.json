@@ -9,7 +9,7 @@
   "runner_eci": 172.1,
   "gap": 3.0,
   "tie": true,
-  "days_in_lead": 6,
+  "days_in_lead": 7,
   "lead_since": "2026-12-11",
   "labs_that_led": [
    "OpenAI",
@@ -1791,5 +1791,5 @@
    "eci": 175.1
   }
  ],
- "today": "2026-12-17"
+ "today": "2026-12-18"
 }
