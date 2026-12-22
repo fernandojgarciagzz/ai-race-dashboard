@@ -40,33 +40,6 @@
    "id": "openai/gpt-oss-20b"
   },
   {
-   "name": "gpt-oss-120b",
-   "org": "OpenAI",
-   "eci": 139.7,
-   "price": 0.0702,
-   "open": true,
-   "frontier": false,
-   "id": "openai/gpt-oss-120b"
-  },
-  {
-   "name": "GLM-5.3-Flash",
-   "org": "Z.ai",
-   "eci": 153.4,
-   "price": 0.0775,
-   "open": true,
-   "frontier": true,
-   "id": "z-ai/glm-5.3-flash"
-  },
-  {
-   "name": "Qwen3.5-9B",
-   "org": "Alibaba",
-   "eci": 139.4,
-   "price": 0.0818,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen3.5-9b"
-  },
-  {
    "name": "DeepSeek V4 Flash 0731",
    "org": "DeepSeek",
    "eci": 154.1,
@@ -74,6 +47,15 @@
    "open": true,
    "frontier": true,
    "id": "deepseek/deepseek-v4-flash-0731"
+  },
+  {
+   "name": "Qwen3.5-9B",
+   "org": "Alibaba",
+   "eci": 139.4,
+   "price": 0.095,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen3.5-9b"
   },
   {
    "name": "Gemma 4 26B A4B",
@@ -112,6 +94,15 @@
    "id": "deepseek/deepseek-v4.1-flash-1017"
   },
   {
+   "name": "gpt-oss-120b",
+   "org": "OpenAI",
+   "eci": 139.7,
+   "price": 0.1575,
+   "open": true,
+   "frontier": false,
+   "id": "openai/gpt-oss-120b"
+  },
+  {
    "name": "Claude Haiku 5.5",
    "org": "Anthropic",
    "eci": 160.1,
@@ -137,6 +128,15 @@
    "open": false,
    "frontier": false,
    "id": "openai/gpt-6-luna"
+  },
+  {
+   "name": "GLM-5.3-Flash",
+   "org": "Z.ai",
+   "eci": 153.4,
+   "price": 0.2325,
+   "open": true,
+   "frontier": false,
+   "id": "z-ai/glm-5.3-flash"
   },
   {
    "name": "Qwen3.5-35B-A3B",
@@ -187,7 +187,7 @@
    "name": "Qwen 3.6 35B-A3B",
    "org": "Alibaba",
    "eci": 143.9,
-   "price": 0.3073,
+   "price": 0.315,
    "open": true,
    "frontier": false,
    "id": "qwen/qwen3.6-35b-a3b"
