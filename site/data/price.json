@@ -1,7 +1,7 @@
 {
  "headline": "Gemini 4 Neon gets within 5 points of the top model for 1x less ($6.00 vs $8.00 per million tokens).",
  "matched": 108,
- "candidates": 145,
+ "candidates": 144,
  "rows": [
   {
    "name": "Inkling 2 Mini",
@@ -211,15 +211,6 @@
    "id": "deepseek/deepseek-chat-v3.1"
   },
   {
-   "name": "GLM-5.3",
-   "org": "Z.ai",
-   "eci": 156.8,
-   "price": 0.4466,
-   "open": true,
-   "frontier": false,
-   "id": "z-ai/glm-5.3"
-  },
-  {
    "name": "GPT-5.6 Luna",
    "org": "OpenAI",
    "eci": 156.7,
@@ -328,6 +319,15 @@
    "id": "z-ai/glm-4.7"
   },
   {
+   "name": "GLM-5.3",
+   "org": "Z.ai",
+   "eci": 156.8,
+   "price": 0.8375,
+   "open": true,
+   "frontier": false,
+   "id": "z-ai/glm-5.3"
+  },
+  {
    "name": "Gemini 3.5 Flash-Lite",
    "org": "Google",
    "eci": 145.5,
@@ -344,15 +344,6 @@
    "open": true,
    "frontier": false,
    "id": "z-ai/glm-5"
-  },
-  {
-   "name": "DeepSeek V4 Pro 0813",
-   "org": "DeepSeek",
-   "eci": 155.7,
-   "price": 0.99,
-   "open": true,
-   "frontier": false,
-   "id": "deepseek/deepseek-v4-pro-0813"
   },
   {
    "name": "Mistral Large 4",
@@ -479,6 +470,15 @@
    "open": false,
    "frontier": false,
    "id": "openai/gpt-5.4-mini"
+  },
+  {
+   "name": "DeepSeek V4 Pro 0813",
+   "org": "DeepSeek",
+   "eci": 155.7,
+   "price": 1.98,
+   "open": true,
+   "frontier": false,
+   "id": "deepseek/deepseek-v4-pro-0813"
   },
   {
    "name": "GPT-6.1 Terra",
