@@ -40,6 +40,15 @@
    "id": "openai/gpt-oss-20b"
   },
   {
+   "name": "Gemma 4 26B A4B",
+   "org": "Google",
+   "eci": 141.2,
+   "price": 0.0844,
+   "open": true,
+   "frontier": false,
+   "id": "google/gemma-4-26b-a4b-it"
+  },
+  {
    "name": "DeepSeek V4 Flash 0731",
    "org": "DeepSeek",
    "eci": 154.1,
@@ -58,13 +67,22 @@
    "id": "qwen/qwen3.5-9b"
   },
   {
-   "name": "Gemma 4 26B A4B",
-   "org": "Google",
-   "eci": 141.2,
-   "price": 0.1125,
+   "name": "DeepSeek V4.1 Flash 1017",
+   "org": "DeepSeek",
+   "eci": 158.8,
+   "price": 0.0963,
+   "open": true,
+   "frontier": true,
+   "id": "deepseek/deepseek-v4.1-flash-1017"
+  },
+  {
+   "name": "DeepSeek V4.1 Flash",
+   "org": "DeepSeek",
+   "eci": 156.7,
+   "price": 0.0975,
    "open": true,
    "frontier": false,
-   "id": "google/gemma-4-26b-a4b-it"
+   "id": "deepseek/deepseek-v4.1-flash"
   },
   {
    "name": "GLM-5.3-Flash",
@@ -92,15 +110,6 @@
    "open": false,
    "frontier": true,
    "id": "meta/muse-ember-1.1"
-  },
-  {
-   "name": "DeepSeek V4.1 Flash 1017",
-   "org": "DeepSeek",
-   "eci": 158.8,
-   "price": 0.147,
-   "open": true,
-   "frontier": false,
-   "id": "deepseek/deepseek-v4.1-flash-1017"
   },
   {
    "name": "gpt-oss-120b",
@@ -146,15 +155,6 @@
    "open": true,
    "frontier": false,
    "id": "thinkingmachines/inkling-2-small"
-  },
-  {
-   "name": "DeepSeek V4.1 Flash",
-   "org": "DeepSeek",
-   "eci": 156.7,
-   "price": 0.245,
-   "open": true,
-   "frontier": false,
-   "id": "deepseek/deepseek-v4.1-flash"
   },
   {
    "name": "DeepSeek-V3.2",
@@ -364,15 +364,6 @@
    "id": "z-ai/glm-5.2"
   },
   {
-   "name": "Qwen3.5 397B-A17B",
-   "org": "Alibaba",
-   "eci": 147.6,
-   "price": 1.0875,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen3.5-397b-a17b"
-  },
-  {
    "name": "Qwen3.6 27B",
    "org": "Alibaba",
    "eci": 146.7,
@@ -389,6 +380,15 @@
    "open": true,
    "frontier": false,
    "id": "moonshotai/kimi-k2.5"
+  },
+  {
+   "name": "Qwen3.5 397B-A17B",
+   "org": "Alibaba",
+   "eci": 147.6,
+   "price": 1.275,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen3.5-397b-a17b"
   },
   {
    "name": "Kimi K2.6",
