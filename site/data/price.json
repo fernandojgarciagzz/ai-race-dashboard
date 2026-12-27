@@ -67,22 +67,22 @@
    "id": "qwen/qwen3.5-9b"
   },
   {
-   "name": "DeepSeek V4.1 Flash 1017",
-   "org": "DeepSeek",
-   "eci": 158.8,
-   "price": 0.0963,
-   "open": true,
-   "frontier": true,
-   "id": "deepseek/deepseek-v4.1-flash-1017"
-  },
-  {
    "name": "DeepSeek V4.1 Flash",
    "org": "DeepSeek",
    "eci": 156.7,
    "price": 0.0975,
    "open": true,
-   "frontier": false,
+   "frontier": true,
    "id": "deepseek/deepseek-v4.1-flash"
+  },
+  {
+   "name": "DeepSeek V4.1 Flash 1017",
+   "org": "DeepSeek",
+   "eci": 158.8,
+   "price": 0.105,
+   "open": true,
+   "frontier": true,
+   "id": "deepseek/deepseek-v4.1-flash-1017"
   },
   {
    "name": "GLM-5.3-Flash",
@@ -232,7 +232,7 @@
    "name": "Muse Glimmer 1.5",
    "org": "Meta",
    "eci": 156.8,
-   "price": 0.525,
+   "price": 0.5175,
    "open": true,
    "frontier": false,
    "id": "meta/muse-glimmer-1.5"
@@ -265,15 +265,6 @@
    "id": "minimax/minimax-m2.5"
   },
   {
-   "name": "Qwen 3.8 27B",
-   "org": "Alibaba",
-   "eci": 150.7,
-   "price": 0.535,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen3.8-27b"
-  },
-  {
    "name": "Qwen3.7-Plus",
    "org": "Alibaba",
    "eci": 147.6,
@@ -290,6 +281,15 @@
    "open": false,
    "frontier": false,
    "id": "google/gemini-3.1-flash-lite"
+  },
+  {
+   "name": "Qwen 3.8 27B",
+   "org": "Alibaba",
+   "eci": 150.7,
+   "price": 0.605,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen3.8-27b"
   },
   {
    "name": "GPT-5 mini",
@@ -407,15 +407,6 @@
    "open": true,
    "frontier": false,
    "id": "moonshotai/kimi-k2.7-code"
-  },
-  {
-   "name": "GLM-5.1",
-   "org": "Z.ai",
-   "eci": 150.3,
-   "price": 1.4835,
-   "open": true,
-   "frontier": false,
-   "id": "z-ai/glm-5.1"
   },
   {
    "name": "Gemini 3.7 Flash",
@@ -632,6 +623,15 @@
    "open": true,
    "frontier": false,
    "id": "mistralai/mistral-medium-3-5"
+  },
+  {
+   "name": "GLM-5.1",
+   "org": "Z.ai",
+   "eci": 150.3,
+   "price": 3.0125,
+   "open": true,
+   "frontier": false,
+   "id": "z-ai/glm-5.1"
   },
   {
    "name": "Gemini 3.5 Flash",
