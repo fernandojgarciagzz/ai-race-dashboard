@@ -4,31 +4,13 @@
  "candidates": 145,
  "rows": [
   {
-   "name": "DeepSeek V4.1 Flash 1214",
-   "org": "DeepSeek",
-   "eci": 160.3,
-   "price": 0.0262,
-   "open": false,
-   "frontier": true,
-   "id": "deepseek/deepseek-v4.1-flash-1214"
-  },
-  {
    "name": "Inkling 2 Mini",
    "org": "Thinking Machines",
    "eci": 150.9,
    "price": 0.0433,
    "open": true,
-   "frontier": false,
+   "frontier": true,
    "id": "thinkingmachines/inkling-2-mini"
-  },
-  {
-   "name": "Qwen4-35B-A3B",
-   "org": "Alibaba",
-   "eci": 150.7,
-   "price": 0.0525,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen4-35b-a3b"
   },
   {
    "name": "Qwen3.7 Flash",
@@ -49,12 +31,21 @@
    "id": "openai/gpt-oss-20b"
   },
   {
+   "name": "Gemma 4 26B A4B",
+   "org": "Google",
+   "eci": 141.2,
+   "price": 0.0894,
+   "open": true,
+   "frontier": false,
+   "id": "google/gemma-4-26b-a4b-it"
+  },
+  {
    "name": "DeepSeek V4 Flash 0731",
    "org": "DeepSeek",
    "eci": 154.2,
    "price": 0.09,
    "open": true,
-   "frontier": false,
+   "frontier": true,
    "id": "deepseek/deepseek-v4-flash-0731"
   },
   {
@@ -72,7 +63,7 @@
    "eci": 156.7,
    "price": 0.0975,
    "open": true,
-   "frontier": false,
+   "frontier": true,
    "id": "deepseek/deepseek-v4.1-flash"
   },
   {
@@ -81,17 +72,8 @@
    "eci": 158.8,
    "price": 0.105,
    "open": true,
-   "frontier": false,
+   "frontier": true,
    "id": "deepseek/deepseek-v4.1-flash-1017"
-  },
-  {
-   "name": "Gemma 4 26B A4B",
-   "org": "Google",
-   "eci": 141.2,
-   "price": 0.1125,
-   "open": true,
-   "frontier": false,
-   "id": "google/gemma-4-26b-a4b-it"
   },
   {
    "name": "GLM-5.3-Flash",
@@ -101,6 +83,15 @@
    "open": true,
    "frontier": false,
    "id": "z-ai/glm-5.3-flash"
+  },
+  {
+   "name": "Qwen4-35B-A3B",
+   "org": "Alibaba",
+   "eci": 150.7,
+   "price": 0.135,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen4-35b-a3b"
   },
   {
    "name": "GPT-5 nano",
@@ -117,7 +108,7 @@
    "eci": 159.9,
    "price": 0.14,
    "open": false,
-   "frontier": false,
+   "frontier": true,
    "id": "meta/muse-ember-1.1"
   },
   {
@@ -135,7 +126,7 @@
    "eci": 160.0,
    "price": 0.2,
    "open": false,
-   "frontier": false,
+   "frontier": true,
    "id": "anthropic/claude-haiku-5.5"
   },
   {
@@ -155,6 +146,15 @@
    "open": false,
    "frontier": false,
    "id": "openai/gpt-6-luna"
+  },
+  {
+   "name": "DeepSeek V4.1 Flash 1214",
+   "org": "DeepSeek",
+   "eci": 160.3,
+   "price": 0.2625,
+   "open": false,
+   "frontier": true,
+   "id": "deepseek/deepseek-v4.1-flash-1214"
   },
   {
    "name": "DeepSeek-V3.2",
@@ -209,6 +209,15 @@
    "open": true,
    "frontier": false,
    "id": "deepseek/deepseek-chat-v3.1"
+  },
+  {
+   "name": "GLM-5.3",
+   "org": "Z.ai",
+   "eci": 156.8,
+   "price": 0.4466,
+   "open": true,
+   "frontier": false,
+   "id": "z-ai/glm-5.3"
   },
   {
    "name": "GPT-5.6 Luna",
@@ -337,15 +346,6 @@
    "id": "z-ai/glm-4.7"
   },
   {
-   "name": "GLM-5.3",
-   "org": "Z.ai",
-   "eci": 156.8,
-   "price": 0.8375,
-   "open": true,
-   "frontier": false,
-   "id": "z-ai/glm-5.3"
-  },
-  {
    "name": "Gemini 3.5 Flash-Lite",
    "org": "Google",
    "eci": 145.7,
@@ -371,15 +371,6 @@
    "open": true,
    "frontier": false,
    "id": "mistralai/mistral-large-4-0"
-  },
-  {
-   "name": "GLM-5.2",
-   "org": "Z.ai",
-   "eci": 152.9,
-   "price": 1.07,
-   "open": true,
-   "frontier": false,
-   "id": "z-ai/glm-5.2"
   },
   {
    "name": "Qwen3.6 27B",
@@ -425,6 +416,15 @@
    "open": true,
    "frontier": false,
    "id": "moonshotai/kimi-k2.7-code"
+  },
+  {
+   "name": "GLM-5.2",
+   "org": "Z.ai",
+   "eci": 152.9,
+   "price": 1.3487,
+   "open": true,
+   "frontier": false,
+   "id": "z-ai/glm-5.2"
   },
   {
    "name": "Gemini 3.7 Flash",
