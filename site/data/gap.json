@@ -282,8 +282,16 @@
    "chaser_country": "China"
   },
   {
-   "date": "2026-12-30",
-   "months": 8.2,
+   "date": "2026-12-31",
+   "months": 8.3,
+   "chaser_best": "Kimi K3.1 Pro",
+   "chaser_eci": 161.2,
+   "chaser_org": "Moonshot",
+   "chaser_country": "China"
+  },
+  {
+   "date": "2026-12-31",
+   "months": 8.3,
    "chaser_best": "Kimi K3.1 Pro",
    "chaser_eci": 161.2,
    "chaser_org": "Moonshot",
@@ -572,8 +580,16 @@
    "chaser_country": "China"
   },
   {
-   "date": "2026-12-30",
-   "months": 8.2,
+   "date": "2026-12-31",
+   "months": 8.3,
+   "chaser_best": "Kimi K3.1 Pro",
+   "chaser_eci": 161.2,
+   "chaser_org": "Moonshot",
+   "chaser_country": "China"
+  },
+  {
+   "date": "2026-12-31",
+   "months": 8.3,
    "chaser_best": "Kimi K3.1 Pro",
    "chaser_eci": 161.2,
    "chaser_org": "Moonshot",

@@ -13,6 +13,15 @@
    "id": "thinkingmachines/inkling-2-mini"
   },
   {
+   "name": "Qwen4-35B-A3B",
+   "org": "Alibaba",
+   "eci": 150.7,
+   "price": 0.0525,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen4-35b-a3b"
+  },
+  {
    "name": "Qwen3.7 Flash",
    "org": "Alibaba",
    "eci": 144.5,
@@ -83,15 +92,6 @@
    "open": true,
    "frontier": false,
    "id": "z-ai/glm-5.3-flash"
-  },
-  {
-   "name": "Qwen4-35B-A3B",
-   "org": "Alibaba",
-   "eci": 150.7,
-   "price": 0.135,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen4-35b-a3b"
   },
   {
    "name": "GPT-5 nano",
