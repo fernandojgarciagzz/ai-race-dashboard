@@ -364,6 +364,15 @@
    "id": "z-ai/glm-5"
   },
   {
+   "name": "Qwen3.6 27B",
+   "org": "Alibaba",
+   "eci": 146.7,
+   "price": 1.04,
+   "open": true,
+   "frontier": false,
+   "id": "qwen/qwen3.6-27b"
+  },
+  {
    "name": "Mistral Large 4",
    "org": "Mistral",
    "eci": 153.7,
@@ -371,15 +380,6 @@
    "open": true,
    "frontier": false,
    "id": "mistralai/mistral-large-4-0"
-  },
-  {
-   "name": "Qwen3.6 27B",
-   "org": "Alibaba",
-   "eci": 146.7,
-   "price": 1.1375,
-   "open": true,
-   "frontier": false,
-   "id": "qwen/qwen3.6-27b"
   },
   {
    "name": "Kimi K2.5",
@@ -427,15 +427,6 @@
    "id": "z-ai/glm-5.2"
   },
   {
-   "name": "Gemini 3.7 Flash",
-   "org": "Google",
-   "eci": 158.4,
-   "price": 1.5,
-   "open": false,
-   "frontier": false,
-   "id": "google/gemini-3.7-flash"
-  },
-  {
    "name": "Amazon Ergo",
    "org": "Amazon",
    "eci": 157.2,
@@ -445,15 +436,6 @@
    "id": "amazon/ergo-1.0"
   },
   {
-   "name": "Gemini 3.6 Flash",
-   "org": "Google",
-   "eci": 154.9,
-   "price": 1.5,
-   "open": false,
-   "frontier": false,
-   "id": "google/gemini-3.6-flash"
-  },
-  {
    "name": "Grok 4.20",
    "org": "xAI",
    "eci": 151.7,
@@ -461,15 +443,6 @@
    "open": false,
    "frontier": false,
    "id": "x-ai/grok-4.20"
-  },
-  {
-   "name": "Gemini 3.8 Flash",
-   "org": "Google",
-   "eci": 158.3,
-   "price": 1.65,
-   "open": false,
-   "frontier": false,
-   "id": "google/gemini-3.8-flash"
   },
   {
    "name": "GPT-5.4 Mini",
@@ -607,6 +580,15 @@
    "id": "google/gemini-4-hydrogen"
   },
   {
+   "name": "Gemini 3.7 Flash",
+   "org": "Google",
+   "eci": 158.4,
+   "price": 3.0,
+   "open": false,
+   "frontier": false,
+   "id": "google/gemini-3.7-flash"
+  },
+  {
    "name": "Grok 4.6",
    "org": "xAI",
    "eci": 157.8,
@@ -623,6 +605,15 @@
    "open": false,
    "frontier": false,
    "id": "x-ai/grok-4.7"
+  },
+  {
+   "name": "Gemini 3.6 Flash",
+   "org": "Google",
+   "eci": 154.9,
+   "price": 3.0,
+   "open": false,
+   "frontier": false,
+   "id": "google/gemini-3.6-flash"
   },
   {
    "name": "Grok 4.5",
@@ -650,6 +641,15 @@
    "open": true,
    "frontier": false,
    "id": "z-ai/glm-5.1"
+  },
+  {
+   "name": "Gemini 3.8 Flash",
+   "org": "Google",
+   "eci": 158.3,
+   "price": 3.3,
+   "open": false,
+   "frontier": false,
+   "id": "google/gemini-3.8-flash"
   },
   {
    "name": "Gemini 3.5 Flash",

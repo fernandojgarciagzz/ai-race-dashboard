@@ -1,5 +1,5 @@
 {
- "headline": "NVIDIA shipped 62% of new AI compute in 2026 Q2 and US designers 97%. Google's TPUs are the only real challenger at 25%; all Chinese chips combined are 3%.",
+ "headline": "NVIDIA shipped 63% of new AI compute in 2026 Q2 and US designers 97%. Google's TPUs are the only real challenger at 25%; all Chinese chips combined are 3%.",
  "quarters": [
   "2024 Q1",
   "2024 Q2",
@@ -32,16 +32,16 @@
    3955115
   ],
   "Google TPU": [
-   121513,
-   141228,
-   182669,
-   283362,
-   440867,
-   629722,
-   800813,
-   875055,
-   923374,
-   1607427
+   120741,
+   141713,
+   182813,
+   283224,
+   437767,
+   624140,
+   798851,
+   872506,
+   914910,
+   1596210
   ],
   "Other US (AMD, Amazon)": [
    88231,
@@ -106,16 +106,16 @@
    12365
   ],
   "Google TPU": [
-   121513,
-   141228,
-   182669,
-   283362,
-   440867,
-   629722,
-   800813,
-   875055,
-   923374,
-   1607427
+   120741,
+   141713,
+   182813,
+   283224,
+   437767,
+   624140,
+   798851,
+   872506,
+   914910,
+   1596210
   ],
   "Huawei": [
    45027,
@@ -143,11 +143,11 @@
   ]
  },
  "latest_share": {
-  "NVIDIA": 0.6249,
-  "Google TPU": 0.254,
-  "Amazon Trainium": 0.0455,
-  "AMD": 0.0412,
-  "Huawei": 0.0323,
+  "NVIDIA": 0.6261,
+  "Google TPU": 0.2527,
+  "Amazon Trainium": 0.0456,
+  "AMD": 0.0413,
+  "Huawei": 0.0324,
   "Cambricon": 0.002
  }
 }
