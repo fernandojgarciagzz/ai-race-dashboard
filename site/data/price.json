@@ -22,6 +22,15 @@
    "id": "qwen/qwen4-35b-a3b"
   },
   {
+   "name": "Gemma 4 26B A4B",
+   "org": "Google",
+   "eci": 141.2,
+   "price": 0.0548,
+   "open": true,
+   "frontier": false,
+   "id": "google/gemma-4-26b-a4b-it"
+  },
+  {
    "name": "Qwen3.7 Flash",
    "org": "Alibaba",
    "eci": 144.5,
@@ -38,15 +47,6 @@
    "open": true,
    "frontier": false,
    "id": "openai/gpt-oss-20b"
-  },
-  {
-   "name": "Gemma 4 26B A4B",
-   "org": "Google",
-   "eci": 141.2,
-   "price": 0.0894,
-   "open": true,
-   "frontier": false,
-   "id": "google/gemma-4-26b-a4b-it"
   },
   {
    "name": "DeepSeek V4 Flash 0731",
@@ -454,6 +454,15 @@
    "id": "openai/gpt-5.4-mini"
   },
   {
+   "name": "GLM-5.1",
+   "org": "Z.ai",
+   "eci": 150.4,
+   "price": 1.8275,
+   "open": true,
+   "frontier": false,
+   "id": "z-ai/glm-5.1"
+  },
+  {
    "name": "DeepSeek V4 Pro 0813",
    "org": "DeepSeek",
    "eci": 155.9,
@@ -632,15 +641,6 @@
    "open": true,
    "frontier": false,
    "id": "mistralai/mistral-medium-3-5"
-  },
-  {
-   "name": "GLM-5.1",
-   "org": "Z.ai",
-   "eci": 150.4,
-   "price": 3.0125,
-   "open": true,
-   "frontier": false,
-   "id": "z-ai/glm-5.1"
   },
   {
    "name": "Gemini 3.8 Flash",
